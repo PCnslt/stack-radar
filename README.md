@@ -134,7 +134,7 @@ A GitHub Actions job checks the official registries (Maven Central, PyPI, npm an
 
 The **Fix** workflow runs daily, once this repository is public, and drafts a fix for one open bug at a time in the projects listed in [`targets.json`](targets.json). A free hosted AI model first writes a test that shows the bug, then the fix. The draft counts only if that test fails before the fix and passes after it, the project's own tests pass, and a second look by the model finds no problem. The project's code runs in a container that has no keys.
 
-What happens next depends on the project's written rules. Every project is on hold for now, because the one that allows automated pull requests also requires a sign-off with a real name:
+What happens next depends on the project's written rules:
 
 - **They allow automated pull requests:** the job opens one, says that an automated job wrote it, and names the responsible person. It sends at most 4 in 30 days and one at a time per project. It stops for a project that closed one without merging it, or that removed the sentence allowing automation.
 - **They want a person, or anything goes wrong:** the job opens an issue here labelled `fix-ready`, with the patch and a link that opens the pull request. Someone has to read the change and send it.
@@ -143,7 +143,9 @@ What happens next depends on the project's written rules. Every project is on ho
 
 1. Add at least one AI key (see below). The small local model is not used for fixes.
 2. [Create a classic token](https://github.com/settings/tokens/new?scopes=public_repo&description=stack-radar) with only `public_repo`, and save it as the secret `SEND_TOKEN`. GitHub does not let the narrower token type open pull requests in other people's projects. Without it, every fix is held.
-3. Only for a project that needs signed-off commits and is set to `auto` in `targets.json`, add the variable `SIGN_OFF` as `Real Name <email>`. It appears publicly on each commit, and it states that you [have the right to submit the change](https://developercertificate.org). Use an email that is verified on the GitHub account so the commit counts.
+3. Make the repository public. Until then the daily run does nothing.
+
+Projects that need signed-off commits get `Shawn R` with the GitHub noreply address. The sign-off states that the sender [has the right to submit the change](https://developercertificate.org). To change it, set the variable `SIGN_OFF` as `Name <email>`, or set the project to `hold` in `targets.json` to stop sending there.
 
 Maintainers may ask questions on a pull request, and a person has to answer those.
 
