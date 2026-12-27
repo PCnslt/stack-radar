@@ -63,9 +63,9 @@ def ai_guides(project):
         try:
             text = sources.fetch_text(f"https://raw.githubusercontent.com/{project}/HEAD/{name}")
         except urllib.error.HTTPError as error:
-            if error.code == 404:
-                continue
-            raise
+            if error.code != 404:
+                links.append(f"{name} could not be read")
+            continue
         if MENTIONS_AI.search(text):
             links.append(f"[{name}](https://github.com/{project}/blob/HEAD/{name})")
     return links
@@ -107,7 +107,7 @@ def run(root, today, save=lambda message: None):
         print(f"{len(after)} issues, no change")
         return
     names = sorted({i["project"] for i in after})
-    with ThreadPoolExecutor(8) as pool:
+    with ThreadPoolExecutor(4) as pool:
         guides = dict(zip(names, pool.map(ai_guides, names)))
     path.parent.mkdir(exist_ok=True)
     path.write_text(json.dumps(after, indent=2, ensure_ascii=False) + "\n")

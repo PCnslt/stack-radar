@@ -1,6 +1,7 @@
 import json
 import tempfile
 import unittest
+import urllib.error
 from datetime import date
 from pathlib import Path
 from unittest import mock
@@ -55,6 +56,19 @@ class Parsers(unittest.TestCase):
             {**base, "tag_name": "v1.0.0", "prerelease": False},
             {**base, "tag_name": "v1.1.0", "prerelease": True}])
         self.assertEqual([r["version"] for r in found], ["v1.0.0"])
+
+
+class Retry(unittest.TestCase):
+    def test_retries_a_busy_server_but_not_a_missing_page(self):
+        def error(code):
+            return urllib.error.HTTPError("u", code, "", {}, None)
+        with mock.patch.object(sources.time, "sleep"), \
+                mock.patch.object(sources.urllib.request, "urlopen", side_effect=[error(503), "page"]) as opened:
+            self.assertEqual(sources._open("https://example.com"), "page")
+            self.assertEqual(opened.call_count, 2)
+            opened.side_effect = [error(404)]
+            with self.assertRaises(urllib.error.HTTPError):
+                sources._open("https://example.com")
 
 
 class Run(unittest.TestCase):

@@ -5,6 +5,8 @@ Each source returns up to KEEP stable releases, highest version first:
 """
 import json
 import os
+import time
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
@@ -13,13 +15,21 @@ from urllib.parse import quote
 from . import versions
 
 KEEP = 10
+ATTEMPTS = 4
 
 
 def _open(url, method="GET", headers=None):
     request = urllib.request.Request(
         url, method=method, headers={"User-Agent": "stack-radar", **(headers or {})}
     )
-    return urllib.request.urlopen(request, timeout=60)
+    for attempt in range(1, ATTEMPTS + 1):
+        try:
+            return urllib.request.urlopen(request, timeout=60)
+        except urllib.error.HTTPError as error:
+            busy = error.code == 429 or error.code >= 500
+            if not busy or attempt == ATTEMPTS:
+                raise
+            time.sleep(3 ** attempt)
 
 
 def fetch_json(url, headers=None):
