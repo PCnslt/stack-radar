@@ -2,6 +2,8 @@ name: Fix
 
 # Drafts a fix for one open bug in another project, then sends it or holds it.
 on:
+  schedule:
+    - cron: "23 7 * * *"
   workflow_dispatch:
     inputs:
       check:
@@ -82,7 +84,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
           SEND_TOKEN: ${{ secrets.SEND_TOKEN }}
-          SIGN_OFF: ${{ vars.SIGN_OFF }}
+          # The name and address on signed-off commits. Both are public.
+          SIGN_OFF: ${{ vars.SIGN_OFF || 'Shawn R <97403801+PCnslt@users.noreply.github.com>' }}
           # The record of attempts is the job's own, so it does not count as a contribution.
           GIT_AUTHOR_NAME: github-actions[bot]
           GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
