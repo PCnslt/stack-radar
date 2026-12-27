@@ -50,19 +50,7 @@ jobs:
           key: ${{ env.MODEL }}
       - name: Start the local model
         if: steps.hosted.outputs.fallback == 'true'
-        run: |
-          mkdir -p ~/models
-          docker run -d --name llm --network host --user "$(id -u):$(id -g)" \
-            -v ~/models:/models -e LLAMA_CACHE=/models -e HF_HOME=/models -e HOME=/models \
-            ghcr.io/ggml-org/llama.cpp:server@sha256:39d531ef01cf30b251ab62fcab590bd8476e8a47f03f371ac6b0830859759365 \
-            -hf "$MODEL" --no-mmproj --ctx-size 8192 --parallel 1 --reasoning-budget 0 --host 127.0.0.1 --port 8080
-          for _ in $(seq 120); do
-            curl -sf http://127.0.0.1:8080/health && exit 0
-            docker ps -q --filter name=llm | grep -q . || break
-            sleep 5
-          done
-          docker logs llm | tail -50
-          exit 1
+        run: sh .github/local-model.sh "$MODEL" 8192 0
       - name: Summarize with the local model
         if: steps.hosted.outputs.fallback == 'true'
         env:

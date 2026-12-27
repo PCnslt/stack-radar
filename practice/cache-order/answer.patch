@@ -1,0 +1,12 @@
+diff --git a/boundcache/cache.py b/boundcache/cache.py
+index 0907fee..51880b1 100644
+--- a/boundcache/cache.py
++++ b/boundcache/cache.py
+@@ -29,6 +29,7 @@ class Cache:
+         return value
+ 
+     def set(self, key, value):
++        self._entries.pop(key, None)
+         if len(self._entries) >= self.size:
+             oldest = next(iter(self._entries))
+             del self._entries[oldest]

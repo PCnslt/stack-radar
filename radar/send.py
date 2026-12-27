@@ -100,10 +100,12 @@ def push_branch(target, draft, patch, settings):
     return fork
 
 
-def check_may_send(target, tried, settings, today):
+def check_may_send(target, draft, tried, settings, today):
     """Raise Hold unless this fix may go out with no person looking at it."""
     if target["send"] != "auto":
         raise Hold(target.get("held_because", "this project wants a person to send it"))
+    if draft.get("local"):
+        raise Hold("the small built-in model wrote it, and a person should check that model's work")
     if not settings["send_token"]:
         raise Hold("the SEND_TOKEN secret is not set")
     if target.get("sign_off") and not re.fullmatch(r"[^<>\n]+ <[^<>\s]+@[^<>\s]+>", settings["sign_off"]):
@@ -170,7 +172,7 @@ def deliver(target, draft, patch, tried, settings, today):
     check_patch(patch)
     fork = None
     try:
-        check_may_send(target, tried, settings, today)
+        check_may_send(target, draft, tried, settings, today)
         fork = push_branch(target, draft, patch, settings)
         try:
             pull = api("POST", f"/repos/{target['repo']}/pulls", settings["send_token"], {

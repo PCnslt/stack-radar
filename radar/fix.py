@@ -16,6 +16,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
 from collections import Counter
 from pathlib import Path
 from urllib.parse import urlencode
@@ -312,7 +313,9 @@ class Draft:
 
     def go(self):
         while self.requests < MAX_REQUESTS:
+            started = time.monotonic()
             answer = self.ask(self.trimmed())
+            print(f"request {self.requests}, {time.monotonic() - started:.0f}s: {answer[-400:]}", flush=True)
             try:
                 reply = self.act(parse(answer))
             except Refused as problem:
@@ -402,7 +405,7 @@ def main(output):
         print("The models stopped answering. This issue will be tried again.")
         return
     patch = result.pop("patch", "")
-    result.update(repo=target["repo"], number=issue["number"], url=issue["url"], base_commit=work.commit)
+    result.update(local=bool(os.environ.get("LLM_LOCAL")), repo=target["repo"], number=issue["number"], url=issue["url"], base_commit=work.commit)
     (output / "fix.patch").write_text(patch)
     (output / "fix.json").write_text(json.dumps(result, indent=2) + "\n")
     print(json.dumps(result, indent=2))

@@ -1,0 +1,49 @@
+name: Practice
+
+# Tries a model that runs inside the job on bugs with known answers. It touches no other project.
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: GGUF model on Hugging Face, as owner/name:quantization
+        required: true
+      thinking:
+        description: Thinking tokens per answer (0 turns thinking off)
+        default: "1000"
+      bugs:
+        description: Folders in practice/, as a JSON list
+        default: '["cache-order", "csv-quotes", "page-loop", "version-order"]'
+
+permissions:
+  contents: read
+
+jobs:
+  practice:
+    strategy:
+      fail-fast: false
+      matrix:
+        bug: ${{ fromJSON(inputs.bugs) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      MODEL: ${{ inputs.model }}
+      THINKING: ${{ inputs.thinking }}
+      BUG: ${{ matrix.bug }}
+      LLM_LOCAL: ${{ inputs.model }}
+      LLM_LOCAL_TOKENS: "4000"
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Start the model
+        run: sh .github/local-model.sh "$MODEL" 32768 "$THINKING"
+      - name: Fix the practice bug
+        run: python -m radar.practice "$BUG"
+      - name: Speed and memory
+        if: always()
+        run: |
+          free -m
+          docker logs llm 2>&1 | grep -E "tokens per second|error|killed" | tail -12

@@ -1,0 +1,19 @@
+diff --git a/tinycsv/reader.py b/tinycsv/reader.py
+index f09cba7..e83d2c3 100644
+--- a/tinycsv/reader.py
++++ b/tinycsv/reader.py
+@@ -6,8 +6,12 @@ def parse_line(line, separator=","):
+     fields = []
+     field = ""
+     quoted = False
+-    for character in line:
+-        if character == '"':
++    characters = iter(enumerate(line))
++    for index, character in characters:
++        if quoted and line[index:index + 2] == '""':
++            field += '"'
++            next(characters)
++        elif character == '"':
+             quoted = not quoted
+         elif character == separator and not quoted:
+             fields.append(field)

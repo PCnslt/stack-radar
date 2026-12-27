@@ -1,0 +1,21 @@
+diff --git a/fetchall/pages.py b/fetchall/pages.py
+index 7b1b817..25a03ce 100644
+--- a/fetchall/pages.py
++++ b/fetchall/pages.py
+@@ -7,13 +7,15 @@ def collect(fetch, size=100, limit=None):
+ 
+     Pages start at 1. A page with fewer than `size` items is the last one.
+     """
++    if limit == 0:
++        return []
+     items = []
+     page = 1
+     while True:
+         batch = retry(lambda: fetch(page, size))
+         items.extend(batch)
+         if len(batch) < size:
+-            return items
++            return items[:limit]
+         if limit is not None and len(items) >= limit:
+             return items[:limit]
+         page += 1
