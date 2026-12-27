@@ -369,7 +369,18 @@ def checkout(target):
     return Workspace(tempfile.mkdtemp(), f"https://github.com/{target['repo']}.git", target["base"])
 
 
+def would_cost_minutes():
+    """Private repositories have a monthly limit on free job time, and a draft can take two hours."""
+    if os.environ.get("GITHUB_EVENT_NAME") != "schedule":
+        return False
+    url = f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}"
+    return sources.fetch_json(url, sources.github_headers())["private"]
+
+
 def main(output):
+    if would_cost_minutes():
+        print("Daily drafts start once this repository is public, where job time is free.")
+        return
     output.mkdir(parents=True, exist_ok=True)
     state = ROOT / "data" / "fixes.json"
     tried = json.loads(state.read_text()) if state.exists() else []

@@ -2,6 +2,8 @@ name: Fix
 
 # Drafts a fix for one open bug in another project, then sends it or holds it.
 on:
+  schedule:
+    - cron: "23 7 * * *"
   workflow_dispatch:
     inputs:
       check:

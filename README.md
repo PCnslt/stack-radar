@@ -132,7 +132,7 @@ A GitHub Actions job checks the official registries (Maven Central, PyPI, npm an
 
 ## Fixes for other projects
 
-The **Fix** workflow drafts a fix for one open bug at a time in the projects listed in [`targets.json`](targets.json). A free hosted AI model first writes a test that shows the bug, then the fix. The draft counts only if that test fails before the fix and passes after it, the project's own tests pass, and a second look by the model finds no problem. The project's code runs in a container that has no keys.
+The **Fix** workflow runs daily, once this repository is public, and drafts a fix for one open bug at a time in the projects listed in [`targets.json`](targets.json). A free hosted AI model first writes a test that shows the bug, then the fix. The draft counts only if that test fails before the fix and passes after it, the project's own tests pass, and a second look by the model finds no problem. The project's code runs in a container that has no keys.
 
 What happens next depends on the project's written rules. Every project is on hold for now, because the one that allows automated pull requests also requires a sign-off with a real name:
 
@@ -172,6 +172,7 @@ Everything runs in GitHub Actions. There is no server and no paid service.
 | Pause or resume it | **Actions**, pick the workflow, then the **...** menu and **Disable workflow** or **Enable workflow** |
 | Add or replace an AI key | **Settings**, **Secrets and variables**, **Actions**. Secrets `GEMINI_API_KEY` ([get one](https://aistudio.google.com/apikey)), `GROQ_API_KEY` ([get one](https://console.groq.com/keys)) and `OPENROUTER_API_KEY` ([get one](https://openrouter.ai/keys)). Each is optional |
 | Use other models | The same page, **Variables** tab: `GEMINI_MODELS`, `GROQ_MODELS` or `OPENROUTER_MODELS`, with model names separated by spaces, tried in order |
+| Check that the projects to fix still build | **Actions**, **Fix**, **Run workflow**, and tick the box |
 | Change what is watched | Edit `watchlist.json` or `projects.json` |
 
 If a key is missing, out of quota or revoked, the job moves to the next service by itself, and to the local model last. Leave billing off in the Google project and stay on Groq's free plan, and the keys cannot cost anything. Paid OpenRouter models are never used.

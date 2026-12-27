@@ -195,6 +195,19 @@ class Pick(unittest.TestCase):
         self.assertIsNone(self.pick(targets, found, ["u2", "u1"], held=fix.MAX_HELD))
 
 
+class Schedule(unittest.TestCase):
+    def skipped(self, event, private):
+        env = {"GITHUB_EVENT_NAME": event, "GITHUB_REPOSITORY": "o/home"}
+        with mock.patch.dict(fix.os.environ, env), \
+                mock.patch.object(fix.sources, "fetch_json", return_value={"private": private}):
+            return fix.would_cost_minutes()
+
+    def test_daily_runs_wait_until_the_repository_is_public(self):
+        self.assertTrue(self.skipped("schedule", True))
+        self.assertFalse(self.skipped("schedule", False))
+        self.assertFalse(self.skipped("workflow_dispatch", True))
+
+
 class Targets(unittest.TestCase):
     def test_every_target_is_complete(self):
         for target in json.loads((fix.ROOT / "targets.json").read_text()):
