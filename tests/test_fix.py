@@ -117,6 +117,15 @@ class Draft(Toy):
         self.assertIn("unknown action", self.model.seen[2])
         self.assertIn("not allowed", self.model.seen[3])
 
+    def test_a_failing_run_of_the_new_test_starts_step_two(self):
+        result = self.draft(CREATE_TEST, {"action": "test", "args": "test_add"}, FIX, FIX_DONE, APPROVE)
+        self.assertEqual(result["outcome"], "fixed")
+        self.assertIn("step 2", self.model.seen[2])
+
+    def test_starts_with_a_list_of_files(self):
+        self.draft()
+        self.assertIn("calc.py", self.model.seen[0])
+
     def test_one_empty_answer_does_not_end_the_draft(self):
         def flaky(messages, script=Script(), empty=[1]):
             if empty:

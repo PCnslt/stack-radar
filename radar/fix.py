@@ -134,6 +134,9 @@ class Workspace:
         shown = "\n".join(lines[start - 1:start + 249])
         return f"{path}, lines {start} to {min(len(lines), start + 249)} of {len(lines)}\n{shown}"
 
+    def files(self):
+        return self._git("ls-files").splitlines()
+
     def search(self, text):
         return self._git("grep", "-nIF", "--untracked", "-e", text, "--", ".", ok=(0, 1)) or "no matches"
 
@@ -210,7 +213,9 @@ class Draft:
         self.target, self.issue, self.work, self.box, self.chat = target, issue, work, box, chat
         self.models, self.requests = [], 0
         self.proof = self.test = None  # lines added in step 1, and the test that shows the bug
-        about = f"Project: {target['repo']}\nTest arguments look like: {target.get('example', target['args'])}\n"
+        files = work.files()
+        listing = "\n".join(files if len(files) <= 80 else sorted({path.split("/")[0] for path in files}))
+        about = f"Project: {target['repo']}\nFiles:\n{listing}\n\nTest arguments look like: {target.get('example', target['args'])}\n"
         self.messages = [{"role": "system", "content": RULES}, {"role": "user", "content": about + self.report()}]
 
     def report(self):
@@ -218,10 +223,13 @@ class Draft:
 
     def ask(self, messages):
         self.requests += 1
-        try:
-            answer, model = self.chat(messages)
-        except llm.Unavailable:  # often a single empty answer, so ask once more
-            answer, model = self.chat(messages)
+        for attempt in range(4):  # small models sometimes give an empty answer
+            try:
+                answer, model = self.chat(messages)
+                break
+            except llm.Unavailable:
+                if attempt == 3:
+                    raise
         if model not in self.models:
             self.models.append(model)
         return answer
@@ -266,7 +274,8 @@ class Draft:
             self.test = None
             raise
         self.proof = added(patch)
-        return "The test shows the bug. Now step 2: fix it."
+        return ("The test fails because of the bug, so step 1 is complete. Now step 2: fix the bug, run the test, "
+                "and then reply with done, a title and a why.")
 
     def finish_fix(self, action):
         title, why = (" ".join(str(action.get(key, "")).split()) for key in ("title", "why"))
@@ -306,6 +315,8 @@ class Draft:
         if kind == "create":
             return self.work.create(str(action["path"]), str(action["text"]))
         if kind == "test":
+            if not self.proof and self.work.patch():
+                return self.finish_test({"test": action["args"]})
             code, output = self.run_test(str(action["args"]))
             return f"exit code {code}\n{short(output)}"
         if kind == "give_up":
