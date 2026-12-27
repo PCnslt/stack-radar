@@ -218,7 +218,10 @@ class Draft:
 
     def ask(self, messages):
         self.requests += 1
-        answer, model = self.chat(messages)
+        try:
+            answer, model = self.chat(messages)
+        except llm.Unavailable:  # often a single empty answer, so ask once more
+            answer, model = self.chat(messages)
         if model not in self.models:
             self.models.append(model)
         return answer

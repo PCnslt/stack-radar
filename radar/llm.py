@@ -2,7 +2,7 @@
 
 Each service is used only when its key is set. All of them speak the OpenAI chat
 format. Set LLM_LOCAL to a model's display name to use a server on this machine
-instead, and LLM_LOCAL_TOKENS to change how long its answers may be.
+instead, and LLM_LOCAL_TOKENS to change how long its answers may be. LLM_LOCAL_JSON=1 makes it answer in JSON.
 """
 import json
 import os
@@ -36,7 +36,10 @@ def _choices():
     """(base URL, key, model, options) for every model worth trying, in order."""
     local = os.environ.get("LLM_LOCAL")
     if local:
-        yield LOCAL_URL, None, local, {"max_tokens": int(os.environ.get("LLM_LOCAL_TOKENS", 2000))}
+        options = {"max_tokens": int(os.environ.get("LLM_LOCAL_TOKENS", 2000))}
+        if os.environ.get("LLM_LOCAL_JSON"):
+            options["response_format"] = {"type": "json_object"}
+        yield LOCAL_URL, None, local, options
         return
     for name, base, models, options in SERVICES:
         key = os.environ.get(f"{name}_API_KEY")

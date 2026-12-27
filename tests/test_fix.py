@@ -117,6 +117,14 @@ class Draft(Toy):
         self.assertIn("unknown action", self.model.seen[2])
         self.assertIn("not allowed", self.model.seen[3])
 
+    def test_one_empty_answer_does_not_end_the_draft(self):
+        def flaky(messages, script=Script(), empty=[1]):
+            if empty:
+                empty.pop()
+                raise fix.llm.Unavailable
+            return script(messages)
+        self.assertEqual(fix.draft(TARGET, ISSUE, self.work, HostSandbox(self.work.tree), flaky)["outcome"], "gave up")
+
     def test_stops_at_the_request_limit(self):
         result = self.draft(*[{"action": "read", "path": "calc.py"}] * 100)
         self.assertEqual(result["outcome"], "gave up")

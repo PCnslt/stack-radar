@@ -66,6 +66,10 @@ class Chat(unittest.TestCase):
         result, _ = self.call(env, reply(""), io.BytesIO(b"<html>"), reply("hi"))
         self.assertEqual(result, ("hi", "three"))
 
+    def test_local_mode_can_require_json(self):
+        with mock.patch.dict(llm.os.environ, {"LLM_LOCAL": "m", "LLM_LOCAL_JSON": "1"}, clear=True):
+            self.assertEqual(list(llm._choices())[0][3]["response_format"], {"type": "json_object"})
+
     def test_no_service_left_is_unavailable(self):
         self.assertEqual(self.call({}), (None, []))
 

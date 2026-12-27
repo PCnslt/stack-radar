@@ -31,6 +31,7 @@ jobs:
       BUG: ${{ matrix.bug }}
       LLM_LOCAL: ${{ inputs.model }}
       LLM_LOCAL_TOKENS: "4000"
+      LLM_LOCAL_JSON: "1"
     steps:
       - uses: actions/checkout@v7
         with:
