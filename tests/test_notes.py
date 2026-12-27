@@ -20,6 +20,10 @@ class Notes(unittest.TestCase):
         self.assertEqual(notes.checked_bullets(answer, source),
                          ["Adds `page.wait()`", "Drops 18.1", r"Thanks \@bob"])
 
+    def test_cleans_credits_and_links(self):
+        text = "* Fix retry by @bob in https://github.com/o/r/pull/1\n* Add [flag](https://x.y) by @al in #22"
+        self.assertEqual(notes.clean(text), "* Fix retry\n* Add flag")
+
     def test_writes_once_and_biggest_first(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)

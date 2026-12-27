@@ -124,7 +124,7 @@ A GitHub Actions job checks the official registries (Maven Central, PyPI, npm an
 
 ## Release notes in short
 
-[`notes/`](notes) holds short summaries of recent release notes. An open AI model writes them inside the GitHub Actions job, with no paid service. Each summary links to the official notes, and any bullet that names a version or code symbol missing from those notes is dropped.
+[`notes/`](notes) holds short summaries of recent release notes. An open AI model writes them inside the GitHub Actions job, with no paid service. Each summary links to the official notes, and any bullet with a version number or quoted code name missing from those notes is dropped.
 
 ## Where help is wanted
 

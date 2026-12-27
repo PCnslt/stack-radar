@@ -63,6 +63,7 @@ def clean(text):
     """Drop markup that adds nothing for the model."""
     text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
     text = re.sub(r"!?\[([^\]]*)\]\([^)]*\)", r"\1", text)
+    text = re.sub(r"\s+by @\S+ in (?:https?://\S+|#\d+)", "", text)
     text = re.sub(r"https?://\S+", "", text)
     return re.sub(r"\n{3,}", "\n\n", text).strip()[:MAX_SOURCE]
 
