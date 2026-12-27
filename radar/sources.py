@@ -22,9 +22,19 @@ def _open(url, method="GET", headers=None):
     return urllib.request.urlopen(request, timeout=60)
 
 
-def _json(url, headers=None):
+def fetch_json(url, headers=None):
     with _open(url, headers=headers) as response:
         return json.load(response)
+
+
+def fetch_text(url):
+    with _open(url) as response:
+        return response.read().decode("utf-8", "replace")
+
+
+def github_headers():
+    token = os.environ.get("GITHUB_TOKEN")
+    return {"Authorization": f"Bearer {token}"} if token else {}
 
 
 def _top(releases):
@@ -84,11 +94,11 @@ def parse_github(_package, document):
 
 
 def fetch_pypi(package):
-    return parse_pypi(package, _json(f"https://pypi.org/pypi/{package}/json"))
+    return parse_pypi(package, fetch_json(f"https://pypi.org/pypi/{package}/json"))
 
 
 def fetch_npm(package):
-    return parse_npm(package, _json(f"https://registry.npmjs.org/{quote(package, safe='@')}"))
+    return parse_npm(package, fetch_json(f"https://registry.npmjs.org/{quote(package, safe='@')}"))
 
 
 def fetch_maven(package):
@@ -107,11 +117,8 @@ def fetch_maven(package):
 
 
 def fetch_github(package):
-    token = os.environ.get("GITHUB_TOKEN")
-    headers = {"Authorization": f"Bearer {token}"} if token else {}
-    return parse_github(
-        package, _json(f"https://api.github.com/repos/{package}/releases?per_page=50", headers)
-    )
+    url = f"https://api.github.com/repos/{package}/releases?per_page=50"
+    return parse_github(package, fetch_json(url, github_headers()))
 
 
 FETCHERS = {

@@ -122,11 +122,16 @@ A GitHub Actions job checks the official registries (Maven Central, PyPI, npm an
 | Nav2 (ROS 2) | [1.5.4](https://github.com/ros-navigation/navigation2/releases/tag/1.5.4) | 2026-12-12 |
 <!-- radar:end -->
 
+## Where help is wanted
+
+[`OPPORTUNITIES.md`](OPPORTUNITIES.md) lists open, unclaimed issues in projects from this stack that invite outside contributors. The job only reads: it never comments or opens pull requests.
+
 ## How it works
 
 | Path | What it holds |
 | --- | --- |
 | [`watchlist.json`](watchlist.json) | The projects to watch, by topic |
+| [`projects.json`](projects.json) | The projects to search for open issues |
 | [`data/`](data) | The 10 highest stable versions of each project, with dates and links |
 | [`digests/`](digests) | A summary of each finished week, grouped by size of update |
 | [`radar/`](radar) | The Python code, standard library only |

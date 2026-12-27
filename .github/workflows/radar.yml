@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["radar/**", "tests/**", "watchlist.json", ".github/workflows/radar.yml"]
+    paths: ["radar/**", "tests/**", "watchlist.json", "projects.json", ".github/workflows/radar.yml"]
 
 permissions:
   contents: write
@@ -27,7 +27,7 @@ jobs:
           python-version: "3.13"
       - name: Test
         run: python -m unittest
-      - name: Check for new releases
+      - name: Check for new releases and open issues
         env:
           GITHUB_TOKEN: ${{ github.token }}
           GIT_AUTHOR_NAME: PCnslt
@@ -35,7 +35,9 @@ jobs:
           # The committer shows that automation made the commit.
           GIT_COMMITTER_NAME: github-actions[bot]
           GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
-        run: python -m radar --commit
+        run: |
+          python -m radar --commit
+          python -m radar.scout --commit
       - name: Push
         if: always()
         env:
