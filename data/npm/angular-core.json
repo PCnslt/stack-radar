@@ -1,0 +1,58 @@
+{
+  "source": "npm",
+  "id": "@angular/core",
+  "name": "Angular",
+  "topic": "Web",
+  "releases": [
+    {
+      "version": "22.3.4",
+      "date": "2026-12-17",
+      "url": "https://www.npmjs.com/package/@angular/core/v/22.3.4"
+    },
+    {
+      "version": "22.3.3",
+      "date": "2026-12-09",
+      "url": "https://www.npmjs.com/package/@angular/core/v/22.3.3"
+    },
+    {
+      "version": "22.3.2",
+      "date": "2026-12-01",
+      "url": "https://www.npmjs.com/package/@angular/core/v/22.3.2"
+    },
+    {
+      "version": "22.3.0",
+      "date": "2026-11-18",
+      "url": "https://www.npmjs.com/package/@angular/core/v/22.3.0"
+    },
+    {
+      "version": "22.2.7",
+      "date": "2026-11-18",
+      "url": "https://www.npmjs.com/package/@angular/core/v/22.2.7"
+    },
+    {
+      "version": "22.2.6",
+      "date": "2026-11-12",
+      "url": "https://www.npmjs.com/package/@angular/core/v/22.2.6"
+    },
+    {
+      "version": "22.2.5",
+      "date": "2026-11-06",
+      "url": "https://www.npmjs.com/package/@angular/core/v/22.2.5"
+    },
+    {
+      "version": "22.2.4",
+      "date": "2026-10-29",
+      "url": "https://www.npmjs.com/package/@angular/core/v/22.2.4"
+    },
+    {
+      "version": "22.2.3",
+      "date": "2026-10-14",
+      "url": "https://www.npmjs.com/package/@angular/core/v/22.2.3"
+    },
+    {
+      "version": "22.2.2",
+      "date": "2026-10-08",
+      "url": "https://www.npmjs.com/package/@angular/core/v/22.2.2"
+    }
+  ]
+}

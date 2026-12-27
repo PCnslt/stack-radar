@@ -1,0 +1,58 @@
+{
+  "source": "pypi",
+  "id": "transformers",
+  "name": "Transformers",
+  "topic": "AI & LLMs",
+  "releases": [
+    {
+      "version": "5.27.1",
+      "date": "2026-12-11",
+      "url": "https://pypi.org/project/transformers/5.27.1/"
+    },
+    {
+      "version": "5.27.0",
+      "date": "2026-12-07",
+      "url": "https://pypi.org/project/transformers/5.27.0/"
+    },
+    {
+      "version": "5.26.0",
+      "date": "2026-12-04",
+      "url": "https://pypi.org/project/transformers/5.26.0/"
+    },
+    {
+      "version": "5.25.1",
+      "date": "2026-12-02",
+      "url": "https://pypi.org/project/transformers/5.25.1/"
+    },
+    {
+      "version": "5.25.0",
+      "date": "2026-12-01",
+      "url": "https://pypi.org/project/transformers/5.25.0/"
+    },
+    {
+      "version": "5.24.1",
+      "date": "2026-11-24",
+      "url": "https://pypi.org/project/transformers/5.24.1/"
+    },
+    {
+      "version": "5.24.0",
+      "date": "2026-11-21",
+      "url": "https://pypi.org/project/transformers/5.24.0/"
+    },
+    {
+      "version": "5.23.0",
+      "date": "2026-11-13",
+      "url": "https://pypi.org/project/transformers/5.23.0/"
+    },
+    {
+      "version": "5.22.2",
+      "date": "2026-11-06",
+      "url": "https://pypi.org/project/transformers/5.22.2/"
+    },
+    {
+      "version": "5.22.1",
+      "date": "2026-10-30",
+      "url": "https://pypi.org/project/transformers/5.22.1/"
+    }
+  ]
+}

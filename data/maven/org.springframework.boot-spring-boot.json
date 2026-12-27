@@ -1,0 +1,58 @@
+{
+  "source": "maven",
+  "id": "org.springframework.boot:spring-boot",
+  "name": "Spring Boot",
+  "topic": "Java & Spring",
+  "releases": [
+    {
+      "version": "4.2.1",
+      "date": "2026-12-17",
+      "url": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot/4.2.1"
+    },
+    {
+      "version": "4.2.0",
+      "date": "2026-11-19",
+      "url": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot/4.2.0"
+    },
+    {
+      "version": "4.1.4",
+      "date": "2026-12-17",
+      "url": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot/4.1.4"
+    },
+    {
+      "version": "4.1.3",
+      "date": "2026-11-19",
+      "url": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot/4.1.3"
+    },
+    {
+      "version": "4.1.2",
+      "date": "2026-10-22",
+      "url": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot/4.1.2"
+    },
+    {
+      "version": "4.1.1",
+      "date": "2026-08-20",
+      "url": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot/4.1.1"
+    },
+    {
+      "version": "4.1.0",
+      "date": "2026-06-10",
+      "url": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot/4.1.0"
+    },
+    {
+      "version": "4.0.11",
+      "date": "2026-12-17",
+      "url": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot/4.0.11"
+    },
+    {
+      "version": "4.0.10",
+      "date": "2026-11-19",
+      "url": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot/4.0.10"
+    },
+    {
+      "version": "4.0.9",
+      "date": "2026-10-22",
+      "url": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot/4.0.9"
+    }
+  ]
+}

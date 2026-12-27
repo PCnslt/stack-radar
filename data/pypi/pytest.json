@@ -1,0 +1,58 @@
+{
+  "source": "pypi",
+  "id": "pytest",
+  "name": "pytest",
+  "topic": "Testing",
+  "releases": [
+    {
+      "version": "9.2.0",
+      "date": "2026-10-27",
+      "url": "https://pypi.org/project/pytest/9.2.0/"
+    },
+    {
+      "version": "9.1.1",
+      "date": "2026-06-19",
+      "url": "https://pypi.org/project/pytest/9.1.1/"
+    },
+    {
+      "version": "9.1.0",
+      "date": "2026-06-13",
+      "url": "https://pypi.org/project/pytest/9.1.0/"
+    },
+    {
+      "version": "9.0.3",
+      "date": "2026-04-07",
+      "url": "https://pypi.org/project/pytest/9.0.3/"
+    },
+    {
+      "version": "9.0.2",
+      "date": "2025-12-06",
+      "url": "https://pypi.org/project/pytest/9.0.2/"
+    },
+    {
+      "version": "9.0.1",
+      "date": "2025-11-12",
+      "url": "https://pypi.org/project/pytest/9.0.1/"
+    },
+    {
+      "version": "9.0.0",
+      "date": "2025-11-08",
+      "url": "https://pypi.org/project/pytest/9.0.0/"
+    },
+    {
+      "version": "8.4.2",
+      "date": "2025-09-04",
+      "url": "https://pypi.org/project/pytest/8.4.2/"
+    },
+    {
+      "version": "8.4.1",
+      "date": "2025-06-18",
+      "url": "https://pypi.org/project/pytest/8.4.1/"
+    },
+    {
+      "version": "8.4.0",
+      "date": "2025-06-02",
+      "url": "https://pypi.org/project/pytest/8.4.0/"
+    }
+  ]
+}

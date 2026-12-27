@@ -1,0 +1,58 @@
+{
+  "source": "pypi",
+  "id": "numpy",
+  "name": "NumPy",
+  "topic": "Data & trading",
+  "releases": [
+    {
+      "version": "2.5.5",
+      "date": "2026-11-15",
+      "url": "https://pypi.org/project/numpy/2.5.5/"
+    },
+    {
+      "version": "2.5.4",
+      "date": "2026-10-10",
+      "url": "https://pypi.org/project/numpy/2.5.4/"
+    },
+    {
+      "version": "2.5.3",
+      "date": "2026-09-06",
+      "url": "https://pypi.org/project/numpy/2.5.3/"
+    },
+    {
+      "version": "2.5.2",
+      "date": "2026-08-09",
+      "url": "https://pypi.org/project/numpy/2.5.2/"
+    },
+    {
+      "version": "2.5.1",
+      "date": "2026-07-04",
+      "url": "https://pypi.org/project/numpy/2.5.1/"
+    },
+    {
+      "version": "2.5.0",
+      "date": "2026-06-21",
+      "url": "https://pypi.org/project/numpy/2.5.0/"
+    },
+    {
+      "version": "2.4.6",
+      "date": "2026-05-18",
+      "url": "https://pypi.org/project/numpy/2.4.6/"
+    },
+    {
+      "version": "2.4.5",
+      "date": "2026-05-15",
+      "url": "https://pypi.org/project/numpy/2.4.5/"
+    },
+    {
+      "version": "2.4.4",
+      "date": "2026-03-29",
+      "url": "https://pypi.org/project/numpy/2.4.4/"
+    },
+    {
+      "version": "2.4.3",
+      "date": "2026-03-09",
+      "url": "https://pypi.org/project/numpy/2.4.3/"
+    }
+  ]
+}

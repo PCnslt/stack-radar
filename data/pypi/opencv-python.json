@@ -1,0 +1,58 @@
+{
+  "source": "pypi",
+  "id": "opencv-python",
+  "name": "OpenCV Python",
+  "topic": "Robotics & drones",
+  "releases": [
+    {
+      "version": "5.1.0.95",
+      "date": "2026-11-17",
+      "url": "https://pypi.org/project/opencv-python/5.1.0.95/"
+    },
+    {
+      "version": "5.0.0.93",
+      "date": "2026-07-02",
+      "url": "https://pypi.org/project/opencv-python/5.0.0.93/"
+    },
+    {
+      "version": "4.14.0.94",
+      "date": "2026-07-28",
+      "url": "https://pypi.org/project/opencv-python/4.14.0.94/"
+    },
+    {
+      "version": "4.13.0.92",
+      "date": "2026-02-05",
+      "url": "https://pypi.org/project/opencv-python/4.13.0.92/"
+    },
+    {
+      "version": "4.13.0.90",
+      "date": "2026-01-18",
+      "url": "https://pypi.org/project/opencv-python/4.13.0.90/"
+    },
+    {
+      "version": "4.12.0.88",
+      "date": "2025-07-07",
+      "url": "https://pypi.org/project/opencv-python/4.12.0.88/"
+    },
+    {
+      "version": "4.11.0.86",
+      "date": "2025-01-16",
+      "url": "https://pypi.org/project/opencv-python/4.11.0.86/"
+    },
+    {
+      "version": "4.10.0.84",
+      "date": "2024-06-17",
+      "url": "https://pypi.org/project/opencv-python/4.10.0.84/"
+    },
+    {
+      "version": "4.10.0.82",
+      "date": "2024-06-03",
+      "url": "https://pypi.org/project/opencv-python/4.10.0.82/"
+    },
+    {
+      "version": "4.9.0.80",
+      "date": "2023-12-31",
+      "url": "https://pypi.org/project/opencv-python/4.9.0.80/"
+    }
+  ]
+}

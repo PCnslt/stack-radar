@@ -1,0 +1,58 @@
+{
+  "source": "npm",
+  "id": "typescript",
+  "name": "TypeScript",
+  "topic": "Web",
+  "releases": [
+    {
+      "version": "7.1.2",
+      "date": "2026-12-17",
+      "url": "https://www.npmjs.com/package/typescript/v/7.1.2"
+    },
+    {
+      "version": "7.1.1-rc",
+      "date": "2026-12-04",
+      "url": "https://www.npmjs.com/package/typescript/v/7.1.1-rc"
+    },
+    {
+      "version": "7.0.2",
+      "date": "2026-07-08",
+      "url": "https://www.npmjs.com/package/typescript/v/7.0.2"
+    },
+    {
+      "version": "7.0.1-rc",
+      "date": "2026-06-18",
+      "url": "https://www.npmjs.com/package/typescript/v/7.0.1-rc"
+    },
+    {
+      "version": "6.0.3",
+      "date": "2026-04-16",
+      "url": "https://www.npmjs.com/package/typescript/v/6.0.3"
+    },
+    {
+      "version": "6.0.2",
+      "date": "2026-03-23",
+      "url": "https://www.npmjs.com/package/typescript/v/6.0.2"
+    },
+    {
+      "version": "6.0.1-rc",
+      "date": "2026-03-06",
+      "url": "https://www.npmjs.com/package/typescript/v/6.0.1-rc"
+    },
+    {
+      "version": "5.9.3",
+      "date": "2025-09-30",
+      "url": "https://www.npmjs.com/package/typescript/v/5.9.3"
+    },
+    {
+      "version": "5.9.2",
+      "date": "2025-07-31",
+      "url": "https://www.npmjs.com/package/typescript/v/5.9.2"
+    },
+    {
+      "version": "5.9.1-rc",
+      "date": "2025-07-24",
+      "url": "https://www.npmjs.com/package/typescript/v/5.9.1-rc"
+    }
+  ]
+}

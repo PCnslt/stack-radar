@@ -1,0 +1,58 @@
+{
+  "source": "pypi",
+  "id": "torch",
+  "name": "PyTorch",
+  "topic": "AI & LLMs",
+  "releases": [
+    {
+      "version": "2.16.0",
+      "date": "2026-12-17",
+      "url": "https://pypi.org/project/torch/2.16.0/"
+    },
+    {
+      "version": "2.15.0",
+      "date": "2026-10-28",
+      "url": "https://pypi.org/project/torch/2.15.0/"
+    },
+    {
+      "version": "2.14.1",
+      "date": "2026-09-30",
+      "url": "https://pypi.org/project/torch/2.14.1/"
+    },
+    {
+      "version": "2.14.0",
+      "date": "2026-09-02",
+      "url": "https://pypi.org/project/torch/2.14.0/"
+    },
+    {
+      "version": "2.13.0",
+      "date": "2026-07-08",
+      "url": "https://pypi.org/project/torch/2.13.0/"
+    },
+    {
+      "version": "2.12.1",
+      "date": "2026-06-17",
+      "url": "https://pypi.org/project/torch/2.12.1/"
+    },
+    {
+      "version": "2.12.0",
+      "date": "2026-05-13",
+      "url": "https://pypi.org/project/torch/2.12.0/"
+    },
+    {
+      "version": "2.11.0",
+      "date": "2026-03-23",
+      "url": "https://pypi.org/project/torch/2.11.0/"
+    },
+    {
+      "version": "2.10.0",
+      "date": "2026-01-21",
+      "url": "https://pypi.org/project/torch/2.10.0/"
+    },
+    {
+      "version": "2.9.1",
+      "date": "2025-11-12",
+      "url": "https://pypi.org/project/torch/2.9.1/"
+    }
+  ]
+}

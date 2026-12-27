@@ -1,0 +1,58 @@
+{
+  "source": "pypi",
+  "id": "pymavlink",
+  "name": "pymavlink",
+  "topic": "Robotics & drones",
+  "releases": [
+    {
+      "version": "2.4.50",
+      "date": "2026-09-24",
+      "url": "https://pypi.org/project/pymavlink/2.4.50/"
+    },
+    {
+      "version": "2.4.49",
+      "date": "2025-08-01",
+      "url": "https://pypi.org/project/pymavlink/2.4.49/"
+    },
+    {
+      "version": "2.4.48",
+      "date": "2025-07-17",
+      "url": "https://pypi.org/project/pymavlink/2.4.48/"
+    },
+    {
+      "version": "2.4.47",
+      "date": "2025-05-22",
+      "url": "https://pypi.org/project/pymavlink/2.4.47/"
+    },
+    {
+      "version": "2.4.43",
+      "date": "2025-03-13",
+      "url": "https://pypi.org/project/pymavlink/2.4.43/"
+    },
+    {
+      "version": "2.4.42",
+      "date": "2024-10-27",
+      "url": "https://pypi.org/project/pymavlink/2.4.42/"
+    },
+    {
+      "version": "2.4.41",
+      "date": "2023-12-16",
+      "url": "https://pypi.org/project/pymavlink/2.4.41/"
+    },
+    {
+      "version": "2.4.40",
+      "date": "2023-08-23",
+      "url": "https://pypi.org/project/pymavlink/2.4.40/"
+    },
+    {
+      "version": "2.4.39",
+      "date": "2023-05-29",
+      "url": "https://pypi.org/project/pymavlink/2.4.39/"
+    },
+    {
+      "version": "2.4.38",
+      "date": "2023-05-02",
+      "url": "https://pypi.org/project/pymavlink/2.4.38/"
+    }
+  ]
+}

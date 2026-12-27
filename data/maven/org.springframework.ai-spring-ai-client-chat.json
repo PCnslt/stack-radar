@@ -1,0 +1,58 @@
+{
+  "source": "maven",
+  "id": "org.springframework.ai:spring-ai-client-chat",
+  "name": "Spring AI",
+  "topic": "Java & Spring",
+  "releases": [
+    {
+      "version": "2.1.1",
+      "date": "2026-12-17",
+      "url": "https://central.sonatype.com/artifact/org.springframework.ai/spring-ai-client-chat/2.1.1"
+    },
+    {
+      "version": "2.1.0",
+      "date": "2026-11-19",
+      "url": "https://central.sonatype.com/artifact/org.springframework.ai/spring-ai-client-chat/2.1.0"
+    },
+    {
+      "version": "2.0.4",
+      "date": "2026-12-17",
+      "url": "https://central.sonatype.com/artifact/org.springframework.ai/spring-ai-client-chat/2.0.4"
+    },
+    {
+      "version": "2.0.3",
+      "date": "2026-11-19",
+      "url": "https://central.sonatype.com/artifact/org.springframework.ai/spring-ai-client-chat/2.0.3"
+    },
+    {
+      "version": "2.0.2",
+      "date": "2026-10-22",
+      "url": "https://central.sonatype.com/artifact/org.springframework.ai/spring-ai-client-chat/2.0.2"
+    },
+    {
+      "version": "2.0.1",
+      "date": "2026-08-20",
+      "url": "https://central.sonatype.com/artifact/org.springframework.ai/spring-ai-client-chat/2.0.1"
+    },
+    {
+      "version": "2.0.0",
+      "date": "2026-06-12",
+      "url": "https://central.sonatype.com/artifact/org.springframework.ai/spring-ai-client-chat/2.0.0"
+    },
+    {
+      "version": "1.1.8",
+      "date": "2026-06-12",
+      "url": "https://central.sonatype.com/artifact/org.springframework.ai/spring-ai-client-chat/1.1.8"
+    },
+    {
+      "version": "1.1.7",
+      "date": "2026-05-22",
+      "url": "https://central.sonatype.com/artifact/org.springframework.ai/spring-ai-client-chat/1.1.7"
+    },
+    {
+      "version": "1.1.6",
+      "date": "2026-05-08",
+      "url": "https://central.sonatype.com/artifact/org.springframework.ai/spring-ai-client-chat/1.1.6"
+    }
+  ]
+}

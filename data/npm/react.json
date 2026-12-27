@@ -1,0 +1,58 @@
+{
+  "source": "npm",
+  "id": "react",
+  "name": "React",
+  "topic": "Web",
+  "releases": [
+    {
+      "version": "19.3.1",
+      "date": "2026-10-14",
+      "url": "https://www.npmjs.com/package/react/v/19.3.1"
+    },
+    {
+      "version": "19.3.0",
+      "date": "2026-09-09",
+      "url": "https://www.npmjs.com/package/react/v/19.3.0"
+    },
+    {
+      "version": "19.2.9",
+      "date": "2026-10-14",
+      "url": "https://www.npmjs.com/package/react/v/19.2.9"
+    },
+    {
+      "version": "19.2.8",
+      "date": "2026-07-21",
+      "url": "https://www.npmjs.com/package/react/v/19.2.8"
+    },
+    {
+      "version": "19.2.7",
+      "date": "2026-06-01",
+      "url": "https://www.npmjs.com/package/react/v/19.2.7"
+    },
+    {
+      "version": "19.2.6",
+      "date": "2026-05-06",
+      "url": "https://www.npmjs.com/package/react/v/19.2.6"
+    },
+    {
+      "version": "19.2.5",
+      "date": "2026-04-08",
+      "url": "https://www.npmjs.com/package/react/v/19.2.5"
+    },
+    {
+      "version": "19.2.4",
+      "date": "2026-01-26",
+      "url": "https://www.npmjs.com/package/react/v/19.2.4"
+    },
+    {
+      "version": "19.2.3",
+      "date": "2025-12-11",
+      "url": "https://www.npmjs.com/package/react/v/19.2.3"
+    },
+    {
+      "version": "19.2.2",
+      "date": "2025-12-11",
+      "url": "https://www.npmjs.com/package/react/v/19.2.2"
+    }
+  ]
+}

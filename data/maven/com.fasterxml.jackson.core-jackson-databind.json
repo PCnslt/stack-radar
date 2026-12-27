@@ -1,0 +1,58 @@
+{
+  "source": "maven",
+  "id": "com.fasterxml.jackson.core:jackson-databind",
+  "name": "Jackson Databind",
+  "topic": "Java & Spring",
+  "releases": [
+    {
+      "version": "2.23.1",
+      "date": "2026-12-13",
+      "url": "https://central.sonatype.com/artifact/com.fasterxml.jackson.core/jackson-databind/2.23.1"
+    },
+    {
+      "version": "2.23.0",
+      "date": "2026-11-08",
+      "url": "https://central.sonatype.com/artifact/com.fasterxml.jackson.core/jackson-databind/2.23.0"
+    },
+    {
+      "version": "2.22.4",
+      "date": "2026-10-17",
+      "url": "https://central.sonatype.com/artifact/com.fasterxml.jackson.core/jackson-databind/2.22.4"
+    },
+    {
+      "version": "2.22.3",
+      "date": "2026-09-21",
+      "url": "https://central.sonatype.com/artifact/com.fasterxml.jackson.core/jackson-databind/2.22.3"
+    },
+    {
+      "version": "2.22.2",
+      "date": "2026-08-16",
+      "url": "https://central.sonatype.com/artifact/com.fasterxml.jackson.core/jackson-databind/2.22.2"
+    },
+    {
+      "version": "2.22.1",
+      "date": "2026-07-07",
+      "url": "https://central.sonatype.com/artifact/com.fasterxml.jackson.core/jackson-databind/2.22.1"
+    },
+    {
+      "version": "2.22.0",
+      "date": "2026-06-01",
+      "url": "https://central.sonatype.com/artifact/com.fasterxml.jackson.core/jackson-databind/2.22.0"
+    },
+    {
+      "version": "2.21.10",
+      "date": "2026-12-13",
+      "url": "https://central.sonatype.com/artifact/com.fasterxml.jackson.core/jackson-databind/2.21.10"
+    },
+    {
+      "version": "2.21.9",
+      "date": "2026-11-24",
+      "url": "https://central.sonatype.com/artifact/com.fasterxml.jackson.core/jackson-databind/2.21.9"
+    },
+    {
+      "version": "2.21.8",
+      "date": "2026-10-17",
+      "url": "https://central.sonatype.com/artifact/com.fasterxml.jackson.core/jackson-databind/2.21.8"
+    }
+  ]
+}

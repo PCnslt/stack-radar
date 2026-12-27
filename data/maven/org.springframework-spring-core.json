@@ -1,0 +1,58 @@
+{
+  "source": "maven",
+  "id": "org.springframework:spring-core",
+  "name": "Spring Framework",
+  "topic": "Java & Spring",
+  "releases": [
+    {
+      "version": "7.1.1",
+      "date": "2026-12-17",
+      "url": "https://central.sonatype.com/artifact/org.springframework/spring-core/7.1.1"
+    },
+    {
+      "version": "7.1.0",
+      "date": "2026-11-19",
+      "url": "https://central.sonatype.com/artifact/org.springframework/spring-core/7.1.0"
+    },
+    {
+      "version": "7.0.12",
+      "date": "2026-12-17",
+      "url": "https://central.sonatype.com/artifact/org.springframework/spring-core/7.0.12"
+    },
+    {
+      "version": "7.0.11",
+      "date": "2026-11-19",
+      "url": "https://central.sonatype.com/artifact/org.springframework/spring-core/7.0.11"
+    },
+    {
+      "version": "7.0.10",
+      "date": "2026-10-22",
+      "url": "https://central.sonatype.com/artifact/org.springframework/spring-core/7.0.10"
+    },
+    {
+      "version": "7.0.9",
+      "date": "2026-08-20",
+      "url": "https://central.sonatype.com/artifact/org.springframework/spring-core/7.0.9"
+    },
+    {
+      "version": "7.0.8",
+      "date": "2026-06-08",
+      "url": "https://central.sonatype.com/artifact/org.springframework/spring-core/7.0.8"
+    },
+    {
+      "version": "7.0.7",
+      "date": "2026-04-17",
+      "url": "https://central.sonatype.com/artifact/org.springframework/spring-core/7.0.7"
+    },
+    {
+      "version": "7.0.6",
+      "date": "2026-03-13",
+      "url": "https://central.sonatype.com/artifact/org.springframework/spring-core/7.0.6"
+    },
+    {
+      "version": "7.0.5",
+      "date": "2026-02-18",
+      "url": "https://central.sonatype.com/artifact/org.springframework/spring-core/7.0.5"
+    }
+  ]
+}

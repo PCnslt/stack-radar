@@ -1,0 +1,58 @@
+{
+  "source": "maven",
+  "id": "org.springframework.security:spring-security-core",
+  "name": "Spring Security",
+  "topic": "Java & Spring",
+  "releases": [
+    {
+      "version": "7.2.1",
+      "date": "2026-12-17",
+      "url": "https://central.sonatype.com/artifact/org.springframework.security/spring-security-core/7.2.1"
+    },
+    {
+      "version": "7.2.0",
+      "date": "2026-11-19",
+      "url": "https://central.sonatype.com/artifact/org.springframework.security/spring-security-core/7.2.0"
+    },
+    {
+      "version": "7.1.4",
+      "date": "2026-12-17",
+      "url": "https://central.sonatype.com/artifact/org.springframework.security/spring-security-core/7.1.4"
+    },
+    {
+      "version": "7.1.3",
+      "date": "2026-11-19",
+      "url": "https://central.sonatype.com/artifact/org.springframework.security/spring-security-core/7.1.3"
+    },
+    {
+      "version": "7.1.2",
+      "date": "2026-10-22",
+      "url": "https://central.sonatype.com/artifact/org.springframework.security/spring-security-core/7.1.2"
+    },
+    {
+      "version": "7.1.1",
+      "date": "2026-08-20",
+      "url": "https://central.sonatype.com/artifact/org.springframework.security/spring-security-core/7.1.1"
+    },
+    {
+      "version": "7.1.0",
+      "date": "2026-06-09",
+      "url": "https://central.sonatype.com/artifact/org.springframework.security/spring-security-core/7.1.0"
+    },
+    {
+      "version": "7.0.10",
+      "date": "2026-12-17",
+      "url": "https://central.sonatype.com/artifact/org.springframework.security/spring-security-core/7.0.10"
+    },
+    {
+      "version": "7.0.9",
+      "date": "2026-11-19",
+      "url": "https://central.sonatype.com/artifact/org.springframework.security/spring-security-core/7.0.9"
+    },
+    {
+      "version": "7.0.8",
+      "date": "2026-10-22",
+      "url": "https://central.sonatype.com/artifact/org.springframework.security/spring-security-core/7.0.8"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "source": "pypi",
+  "id": "mcp",
+  "name": "MCP Python SDK",
+  "topic": "AI & LLMs",
+  "releases": [
+    {
+      "version": "2.4.1",
+      "date": "2026-12-23",
+      "url": "https://pypi.org/project/mcp/2.4.1/"
+    },
+    {
+      "version": "2.4.0",
+      "date": "2026-12-18",
+      "url": "https://pypi.org/project/mcp/2.4.0/"
+    },
+    {
+      "version": "2.3.0",
+      "date": "2026-10-02",
+      "url": "https://pypi.org/project/mcp/2.3.0/"
+    },
+    {
+      "version": "2.2.0",
+      "date": "2026-09-07",
+      "url": "https://pypi.org/project/mcp/2.2.0/"
+    },
+    {
+      "version": "2.1.1",
+      "date": "2026-08-25",
+      "url": "https://pypi.org/project/mcp/2.1.1/"
+    },
+    {
+      "version": "2.1.0",
+      "date": "2026-08-24",
+      "url": "https://pypi.org/project/mcp/2.1.0/"
+    },
+    {
+      "version": "2.0.1",
+      "date": "2026-08-26",
+      "url": "https://pypi.org/project/mcp/2.0.1/"
+    },
+    {
+      "version": "2.0.0",
+      "date": "2026-07-28",
+      "url": "https://pypi.org/project/mcp/2.0.0/"
+    },
+    {
+      "version": "1.30.0",
+      "date": "2026-09-07",
+      "url": "https://pypi.org/project/mcp/1.30.0/"
+    },
+    {
+      "version": "1.29.1",
+      "date": "2026-08-24",
+      "url": "https://pypi.org/project/mcp/1.29.1/"
+    }
+  ]
+}

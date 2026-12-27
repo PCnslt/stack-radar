@@ -1,0 +1,58 @@
+{
+  "source": "npm",
+  "id": "@cucumber/cucumber",
+  "name": "Cucumber.js",
+  "topic": "Testing",
+  "releases": [
+    {
+      "version": "13.3.0",
+      "date": "2026-10-05",
+      "url": "https://www.npmjs.com/package/@cucumber/cucumber/v/13.3.0"
+    },
+    {
+      "version": "13.2.1",
+      "date": "2026-08-04",
+      "url": "https://www.npmjs.com/package/@cucumber/cucumber/v/13.2.1"
+    },
+    {
+      "version": "13.2.0",
+      "date": "2026-07-20",
+      "url": "https://www.npmjs.com/package/@cucumber/cucumber/v/13.2.0"
+    },
+    {
+      "version": "13.1.1",
+      "date": "2026-07-16",
+      "url": "https://www.npmjs.com/package/@cucumber/cucumber/v/13.1.1"
+    },
+    {
+      "version": "13.1.0",
+      "date": "2026-07-14",
+      "url": "https://www.npmjs.com/package/@cucumber/cucumber/v/13.1.0"
+    },
+    {
+      "version": "13.0.0",
+      "date": "2026-06-02",
+      "url": "https://www.npmjs.com/package/@cucumber/cucumber/v/13.0.0"
+    },
+    {
+      "version": "12.9.0",
+      "date": "2026-05-15",
+      "url": "https://www.npmjs.com/package/@cucumber/cucumber/v/12.9.0"
+    },
+    {
+      "version": "12.8.3",
+      "date": "2026-05-09",
+      "url": "https://www.npmjs.com/package/@cucumber/cucumber/v/12.8.3"
+    },
+    {
+      "version": "12.8.2",
+      "date": "2026-04-25",
+      "url": "https://www.npmjs.com/package/@cucumber/cucumber/v/12.8.2"
+    },
+    {
+      "version": "12.8.1",
+      "date": "2026-04-14",
+      "url": "https://www.npmjs.com/package/@cucumber/cucumber/v/12.8.1"
+    }
+  ]
+}

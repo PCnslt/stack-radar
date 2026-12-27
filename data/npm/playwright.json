@@ -1,0 +1,58 @@
+{
+  "source": "npm",
+  "id": "playwright",
+  "name": "Playwright",
+  "topic": "Testing",
+  "releases": [
+    {
+      "version": "1.66.1",
+      "date": "2026-12-17",
+      "url": "https://www.npmjs.com/package/playwright/v/1.66.1"
+    },
+    {
+      "version": "1.66.0",
+      "date": "2026-12-10",
+      "url": "https://www.npmjs.com/package/playwright/v/1.66.0"
+    },
+    {
+      "version": "1.65.2",
+      "date": "2026-12-01",
+      "url": "https://www.npmjs.com/package/playwright/v/1.65.2"
+    },
+    {
+      "version": "1.65.1",
+      "date": "2026-11-13",
+      "url": "https://www.npmjs.com/package/playwright/v/1.65.1"
+    },
+    {
+      "version": "1.65.0",
+      "date": "2026-11-05",
+      "url": "https://www.npmjs.com/package/playwright/v/1.65.0"
+    },
+    {
+      "version": "1.64.1",
+      "date": "2026-10-14",
+      "url": "https://www.npmjs.com/package/playwright/v/1.64.1"
+    },
+    {
+      "version": "1.64.0",
+      "date": "2026-10-07",
+      "url": "https://www.npmjs.com/package/playwright/v/1.64.0"
+    },
+    {
+      "version": "1.63.0",
+      "date": "2026-09-04",
+      "url": "https://www.npmjs.com/package/playwright/v/1.63.0"
+    },
+    {
+      "version": "1.62.1",
+      "date": "2026-07-30",
+      "url": "https://www.npmjs.com/package/playwright/v/1.62.1"
+    },
+    {
+      "version": "1.62.0",
+      "date": "2026-07-24",
+      "url": "https://www.npmjs.com/package/playwright/v/1.62.0"
+    }
+  ]
+}

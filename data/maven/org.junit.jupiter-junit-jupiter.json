@@ -1,0 +1,58 @@
+{
+  "source": "maven",
+  "id": "org.junit.jupiter:junit-jupiter",
+  "name": "JUnit Jupiter",
+  "topic": "Testing",
+  "releases": [
+    {
+      "version": "6.1.3",
+      "date": "2026-08-07",
+      "url": "https://central.sonatype.com/artifact/org.junit.jupiter/junit-jupiter/6.1.3"
+    },
+    {
+      "version": "6.1.2",
+      "date": "2026-07-12",
+      "url": "https://central.sonatype.com/artifact/org.junit.jupiter/junit-jupiter/6.1.2"
+    },
+    {
+      "version": "6.1.1",
+      "date": "2026-06-28",
+      "url": "https://central.sonatype.com/artifact/org.junit.jupiter/junit-jupiter/6.1.1"
+    },
+    {
+      "version": "6.1.0",
+      "date": "2026-05-19",
+      "url": "https://central.sonatype.com/artifact/org.junit.jupiter/junit-jupiter/6.1.0"
+    },
+    {
+      "version": "6.0.3",
+      "date": "2026-02-15",
+      "url": "https://central.sonatype.com/artifact/org.junit.jupiter/junit-jupiter/6.0.3"
+    },
+    {
+      "version": "6.0.2",
+      "date": "2026-01-06",
+      "url": "https://central.sonatype.com/artifact/org.junit.jupiter/junit-jupiter/6.0.2"
+    },
+    {
+      "version": "6.0.1",
+      "date": "2025-10-31",
+      "url": "https://central.sonatype.com/artifact/org.junit.jupiter/junit-jupiter/6.0.1"
+    },
+    {
+      "version": "6.0.0",
+      "date": "2025-09-30",
+      "url": "https://central.sonatype.com/artifact/org.junit.jupiter/junit-jupiter/6.0.0"
+    },
+    {
+      "version": "5.14.5",
+      "date": "2026-11-27",
+      "url": "https://central.sonatype.com/artifact/org.junit.jupiter/junit-jupiter/5.14.5"
+    },
+    {
+      "version": "5.14.4",
+      "date": "2026-04-26",
+      "url": "https://central.sonatype.com/artifact/org.junit.jupiter/junit-jupiter/5.14.4"
+    }
+  ]
+}

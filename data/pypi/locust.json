@@ -1,0 +1,58 @@
+{
+  "source": "pypi",
+  "id": "locust",
+  "name": "Locust",
+  "topic": "Testing",
+  "releases": [
+    {
+      "version": "2.48.0",
+      "date": "2026-12-02",
+      "url": "https://pypi.org/project/locust/2.48.0/"
+    },
+    {
+      "version": "2.47.0",
+      "date": "2026-10-21",
+      "url": "https://pypi.org/project/locust/2.47.0/"
+    },
+    {
+      "version": "2.46.7",
+      "date": "2026-10-04",
+      "url": "https://pypi.org/project/locust/2.46.7/"
+    },
+    {
+      "version": "2.46.6",
+      "date": "2026-09-17",
+      "url": "https://pypi.org/project/locust/2.46.6/"
+    },
+    {
+      "version": "2.46.5",
+      "date": "2026-09-07",
+      "url": "https://pypi.org/project/locust/2.46.5/"
+    },
+    {
+      "version": "2.46.4",
+      "date": "2026-08-24",
+      "url": "https://pypi.org/project/locust/2.46.4/"
+    },
+    {
+      "version": "2.46.3",
+      "date": "2026-08-01",
+      "url": "https://pypi.org/project/locust/2.46.3/"
+    },
+    {
+      "version": "2.46.2",
+      "date": "2026-07-24",
+      "url": "https://pypi.org/project/locust/2.46.2/"
+    },
+    {
+      "version": "2.46.1",
+      "date": "2026-07-21",
+      "url": "https://pypi.org/project/locust/2.46.1/"
+    },
+    {
+      "version": "2.46.0",
+      "date": "2026-07-19",
+      "url": "https://pypi.org/project/locust/2.46.0/"
+    }
+  ]
+}

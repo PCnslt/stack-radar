@@ -1,0 +1,58 @@
+{
+  "source": "maven",
+  "id": "org.testcontainers:testcontainers",
+  "name": "Testcontainers Java",
+  "topic": "Testing",
+  "releases": [
+    {
+      "version": "2.0.5",
+      "date": "2026-04-20",
+      "url": "https://central.sonatype.com/artifact/org.testcontainers/testcontainers/2.0.5"
+    },
+    {
+      "version": "2.0.4",
+      "date": "2026-03-19",
+      "url": "https://central.sonatype.com/artifact/org.testcontainers/testcontainers/2.0.4"
+    },
+    {
+      "version": "2.0.3",
+      "date": "2025-12-15",
+      "url": "https://central.sonatype.com/artifact/org.testcontainers/testcontainers/2.0.3"
+    },
+    {
+      "version": "2.0.2",
+      "date": "2025-11-13",
+      "url": "https://central.sonatype.com/artifact/org.testcontainers/testcontainers/2.0.2"
+    },
+    {
+      "version": "2.0.1",
+      "date": "2025-10-16",
+      "url": "https://central.sonatype.com/artifact/org.testcontainers/testcontainers/2.0.1"
+    },
+    {
+      "version": "2.0.0",
+      "date": "2025-10-14",
+      "url": "https://central.sonatype.com/artifact/org.testcontainers/testcontainers/2.0.0"
+    },
+    {
+      "version": "1.21.4",
+      "date": "2025-12-16",
+      "url": "https://central.sonatype.com/artifact/org.testcontainers/testcontainers/1.21.4"
+    },
+    {
+      "version": "1.21.3",
+      "date": "2025-06-28",
+      "url": "https://central.sonatype.com/artifact/org.testcontainers/testcontainers/1.21.3"
+    },
+    {
+      "version": "1.21.2",
+      "date": "2025-06-18",
+      "url": "https://central.sonatype.com/artifact/org.testcontainers/testcontainers/1.21.2"
+    },
+    {
+      "version": "1.21.1",
+      "date": "2025-05-29",
+      "url": "https://central.sonatype.com/artifact/org.testcontainers/testcontainers/1.21.1"
+    }
+  ]
+}

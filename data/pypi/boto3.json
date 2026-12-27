@@ -1,0 +1,58 @@
+{
+  "source": "pypi",
+  "id": "boto3",
+  "name": "boto3",
+  "topic": "AWS & infrastructure",
+  "releases": [
+    {
+      "version": "1.45.8",
+      "date": "2026-12-23",
+      "url": "https://pypi.org/project/boto3/1.45.8/"
+    },
+    {
+      "version": "1.45.7",
+      "date": "2026-12-22",
+      "url": "https://pypi.org/project/boto3/1.45.7/"
+    },
+    {
+      "version": "1.45.6",
+      "date": "2026-12-21",
+      "url": "https://pypi.org/project/boto3/1.45.6/"
+    },
+    {
+      "version": "1.45.5",
+      "date": "2026-12-18",
+      "url": "https://pypi.org/project/boto3/1.45.5/"
+    },
+    {
+      "version": "1.45.4",
+      "date": "2026-12-18",
+      "url": "https://pypi.org/project/boto3/1.45.4/"
+    },
+    {
+      "version": "1.45.3",
+      "date": "2026-12-17",
+      "url": "https://pypi.org/project/boto3/1.45.3/"
+    },
+    {
+      "version": "1.45.2",
+      "date": "2026-12-16",
+      "url": "https://pypi.org/project/boto3/1.45.2/"
+    },
+    {
+      "version": "1.45.1",
+      "date": "2026-12-15",
+      "url": "https://pypi.org/project/boto3/1.45.1/"
+    },
+    {
+      "version": "1.45.0",
+      "date": "2026-12-14",
+      "url": "https://pypi.org/project/boto3/1.45.0/"
+    },
+    {
+      "version": "1.44.23",
+      "date": "2026-12-10",
+      "url": "https://pypi.org/project/boto3/1.44.23/"
+    }
+  ]
+}

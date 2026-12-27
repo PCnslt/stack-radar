@@ -1,0 +1,58 @@
+{
+  "source": "npm",
+  "id": "@aws-sdk/client-s3",
+  "name": "AWS SDK for JavaScript (S3)",
+  "topic": "AWS & infrastructure",
+  "releases": [
+    {
+      "version": "3.1197.0",
+      "date": "2026-12-23",
+      "url": "https://www.npmjs.com/package/@aws-sdk/client-s3/v/3.1197.0"
+    },
+    {
+      "version": "3.1196.0",
+      "date": "2026-12-22",
+      "url": "https://www.npmjs.com/package/@aws-sdk/client-s3/v/3.1196.0"
+    },
+    {
+      "version": "3.1195.0",
+      "date": "2026-12-21",
+      "url": "https://www.npmjs.com/package/@aws-sdk/client-s3/v/3.1195.0"
+    },
+    {
+      "version": "3.1194.0",
+      "date": "2026-12-18",
+      "url": "https://www.npmjs.com/package/@aws-sdk/client-s3/v/3.1194.0"
+    },
+    {
+      "version": "3.1193.0",
+      "date": "2026-12-17",
+      "url": "https://www.npmjs.com/package/@aws-sdk/client-s3/v/3.1193.0"
+    },
+    {
+      "version": "3.1192.0",
+      "date": "2026-12-16",
+      "url": "https://www.npmjs.com/package/@aws-sdk/client-s3/v/3.1192.0"
+    },
+    {
+      "version": "3.1191.0",
+      "date": "2026-12-15",
+      "url": "https://www.npmjs.com/package/@aws-sdk/client-s3/v/3.1191.0"
+    },
+    {
+      "version": "3.1190.0",
+      "date": "2026-12-14",
+      "url": "https://www.npmjs.com/package/@aws-sdk/client-s3/v/3.1190.0"
+    },
+    {
+      "version": "3.1189.0",
+      "date": "2026-12-10",
+      "url": "https://www.npmjs.com/package/@aws-sdk/client-s3/v/3.1189.0"
+    },
+    {
+      "version": "3.1188.0",
+      "date": "2026-12-09",
+      "url": "https://www.npmjs.com/package/@aws-sdk/client-s3/v/3.1188.0"
+    }
+  ]
+}

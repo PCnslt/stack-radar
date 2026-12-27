@@ -1,0 +1,58 @@
+{
+  "source": "pypi",
+  "id": "anthropic",
+  "name": "Anthropic Python SDK",
+  "topic": "AI & LLMs",
+  "releases": [
+    {
+      "version": "2.25.0",
+      "date": "2026-12-22",
+      "url": "https://pypi.org/project/anthropic/2.25.0/"
+    },
+    {
+      "version": "2.24.0",
+      "date": "2026-12-21",
+      "url": "https://pypi.org/project/anthropic/2.24.0/"
+    },
+    {
+      "version": "2.23.0",
+      "date": "2026-12-18",
+      "url": "https://pypi.org/project/anthropic/2.23.0/"
+    },
+    {
+      "version": "2.22.0",
+      "date": "2026-12-16",
+      "url": "https://pypi.org/project/anthropic/2.22.0/"
+    },
+    {
+      "version": "2.21.0",
+      "date": "2026-12-14",
+      "url": "https://pypi.org/project/anthropic/2.21.0/"
+    },
+    {
+      "version": "2.20.0",
+      "date": "2026-12-10",
+      "url": "https://pypi.org/project/anthropic/2.20.0/"
+    },
+    {
+      "version": "2.19.0",
+      "date": "2026-12-09",
+      "url": "https://pypi.org/project/anthropic/2.19.0/"
+    },
+    {
+      "version": "2.18.0",
+      "date": "2026-12-07",
+      "url": "https://pypi.org/project/anthropic/2.18.0/"
+    },
+    {
+      "version": "2.17.0",
+      "date": "2026-12-03",
+      "url": "https://pypi.org/project/anthropic/2.17.0/"
+    },
+    {
+      "version": "2.16.0",
+      "date": "2026-12-01",
+      "url": "https://pypi.org/project/anthropic/2.16.0/"
+    }
+  ]
+}
