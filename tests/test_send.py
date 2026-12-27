@@ -95,6 +95,7 @@ class Send(unittest.TestCase):
             "monthly limit": dict(github=GitHub(old_state={"state": "open"}), tried=recent),
             "was closed": dict(github=GitHub(old_state={"state": "closed", "merged_at": None}), tried=rejected),
             "person to send": dict(github=GitHub(), target={**TARGET, "send": "hold"}),
+            "needs a real name": dict(github=GitHub(), target={**TARGET, "send": "hold", "held_because": "it needs a real name"}),
             "SIGN_OFF": dict(github=GitHub(), settings={**SETTINGS, "sign_off": ""}),
             "SEND_TOKEN": dict(github=GitHub(), settings={**SETTINGS, "send_token": ""}),
             "sending failed": dict(github=GitHub(fail=("/pulls",))),

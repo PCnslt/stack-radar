@@ -25,7 +25,7 @@ from .__main__ import ROOT, commit
 from .fix import check_patch
 
 MONTHLY = 4  # pull requests in 30 days, over all projects
-AUTHOR = ("PCnslt", "97403801+PCnslt@users.noreply.github.com")
+AUTHOR = ("Shawn R", "97403801+PCnslt@users.noreply.github.com")
 
 
 class Hold(Exception):
@@ -103,7 +103,7 @@ def push_branch(target, draft, patch, settings):
 def check_may_send(target, tried, settings, today):
     """Raise Hold unless this fix may go out with no person looking at it."""
     if target["send"] != "auto":
-        raise Hold("this project wants a person to send it, or its rules do not clearly allow automation")
+        raise Hold(target.get("held_because", "this project wants a person to send it"))
     if not settings["send_token"]:
         raise Hold("the SEND_TOKEN secret is not set")
     if target.get("sign_off") and not re.fullmatch(r"[^<>\n]+ <[^<>\s]+@[^<>\s]+>", settings["sign_off"]):

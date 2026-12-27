@@ -2,7 +2,8 @@
   {
     "repo": "vortex-data/vortex",
     "base": "develop",
-    "send": "auto",
+    "send": "hold",
+    "held_because": "Vortex requires a sign-off with the real name and email of the person sending it, and allows no pseudonyms",
     "sign_off": true,
     "rule": {
       "file": "docs/project/contributing.md",

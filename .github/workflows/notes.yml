@@ -20,7 +20,7 @@ jobs:
     env:
       TZ: America/New_York
       GITHUB_TOKEN: ${{ github.token }}
-      GIT_AUTHOR_NAME: PCnslt
+      GIT_AUTHOR_NAME: Shawn R
       GIT_AUTHOR_EMAIL: 97403801+PCnslt@users.noreply.github.com
       GIT_COMMITTER_NAME: github-actions[bot]
       GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
