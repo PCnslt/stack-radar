@@ -61,7 +61,7 @@ def ai_guides(project):
     links = []
     for name in GUIDES:
         try:
-            text = sources.fetch_text(f"https://raw.githubusercontent.com/{project}/HEAD/{name}")
+            text = sources.fetch_github_file(project, name)
         except urllib.error.HTTPError as error:
             if error.code != 404:
                 links.append(f"{name} could not be read")

@@ -37,11 +37,6 @@ def fetch_json(url, headers=None):
         return json.load(response)
 
 
-def fetch_text(url):
-    with _open(url) as response:
-        return response.read().decode("utf-8", "replace")
-
-
 def github_headers():
     token = os.environ.get("GITHUB_TOKEN")
     return {"Authorization": f"Bearer {token}"} if token else {}
@@ -129,6 +124,12 @@ def fetch_maven(package):
 def fetch_github(package):
     url = f"https://api.github.com/repos/{package}/releases?per_page=50"
     return parse_github(package, fetch_json(url, github_headers()))
+
+
+def fetch_github_file(project, path):
+    headers = {**github_headers(), "Accept": "application/vnd.github.raw+json"}
+    with _open(f"https://api.github.com/repos/{project}/contents/{path}", headers=headers) as response:
+        return response.read().decode("utf-8", "replace")
 
 
 FETCHERS = {
