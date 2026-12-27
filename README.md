@@ -128,7 +128,24 @@ A GitHub Actions job checks the official registries (Maven Central, PyPI, npm an
 
 ## Where help is wanted
 
-[`OPPORTUNITIES.md`](OPPORTUNITIES.md) lists open, unclaimed issues in projects from this stack that invite outside contributors. The job only reads: it never comments or opens pull requests.
+[`OPPORTUNITIES.md`](OPPORTUNITIES.md) lists open, unclaimed issues in projects from this stack that invite outside contributors. This list is read-only: the job that makes it never comments or opens pull requests.
+
+## Fixes for other projects
+
+The **Fix** workflow drafts a fix for one open bug at a time in the projects listed in [`targets.json`](targets.json). A free hosted AI model first writes a test that shows the bug, then the fix. The draft counts only if that test fails before the fix and passes after it, the project's own tests pass, and a second look by the model finds no problem. The project's code runs in a container that has no keys.
+
+What happens next depends on the project's written rules:
+
+- **They allow automated pull requests:** the job opens one, says that an automated job wrote it, and names the responsible person. It sends at most 4 in 30 days and one at a time per project. It stops for a project that closed one without merging it, or that removed the sentence allowing automation.
+- **They want a person, or anything goes wrong:** the job opens an issue here labelled `fix-ready`, with the patch and a link that opens the pull request. Someone has to read the change and send it.
+
+[`data/fixes.json`](data) records every attempt. To set it up:
+
+1. Add at least one AI key (see below). The small local model is not used for fixes.
+2. [Create a classic token](https://github.com/settings/tokens/new?scopes=public_repo&description=stack-radar) with only `public_repo`, and save it as the secret `SEND_TOKEN`. GitHub does not let the narrower token type open pull requests in other people's projects. Without it, every fix is held.
+3. For projects that need signed-off commits, add the variable `SIGN_OFF` as `Real Name <email>`. It appears publicly on each commit, and it states that you [have the right to submit the change](https://developercertificate.org). Use an email that is verified on the GitHub account so the commit counts.
+
+Maintainers may ask questions on a pull request, and a person has to answer those.
 
 ## How it works
 
@@ -137,6 +154,7 @@ A GitHub Actions job checks the official registries (Maven Central, PyPI, npm an
 | [`watchlist.json`](watchlist.json) | The projects to watch, by topic |
 | [`projects.json`](projects.json) | The projects to search for open issues |
 | [`data/`](data) | The 10 highest stable versions of each project, with dates and links |
+| [`targets.json`](targets.json) | The projects to fix bugs in, with their rules and test commands |
 | [`notes/`](notes) | AI summaries of release notes |
 | [`digests/`](digests) | A summary of each finished week, grouped by size of update |
 | [`radar/`](radar) | The Python code, standard library only |
@@ -150,7 +168,7 @@ Everything runs in GitHub Actions. There is no server and no paid service.
 | To do this | Go here |
 | --- | --- |
 | See whether it is working | The **Actions** tab. A green tick is a good run, and a red cross opens the error |
-| Run it now | **Actions**, pick **Radar** or **Notes**, then **Run workflow** |
+| Run it now | **Actions**, pick **Radar**, **Notes** or **Fix**, then **Run workflow** |
 | Pause or resume it | **Actions**, pick the workflow, then the **...** menu and **Disable workflow** or **Enable workflow** |
 | Add or replace an AI key | **Settings**, **Secrets and variables**, **Actions**. Secrets `GEMINI_API_KEY` ([get one](https://aistudio.google.com/apikey)), `GROQ_API_KEY` ([get one](https://console.groq.com/keys)) and `OPENROUTER_API_KEY` ([get one](https://openrouter.ai/keys)). Each is optional |
 | Use other models | The same page, **Variables** tab: `GEMINI_MODELS`, `GROQ_MODELS` or `OPENROUTER_MODELS`, with model names separated by spaces, tried in order |

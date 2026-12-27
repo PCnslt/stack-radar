@@ -5,6 +5,7 @@ format. Set LLM_LOCAL to a model's display name to use a server on this machine 
 """
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -47,6 +48,19 @@ def _choices():
             yield base, key, model, options
 
 
+def _wait(error):
+    """Seconds until a per-minute limit resets, or None when waiting will not help."""
+    if error.code != 429:
+        return None
+    text = error.read().decode("utf-8", "replace")
+    if "PerDay" in text:
+        return None
+    # Google puts the time in the reply, the others in a header.
+    found = re.search(r"(\d+)(?:\.\d+)?s?$", error.headers.get("Retry-After", "")) \
+        or re.search(r'"retryDelay":\s*"(\d+)', text)
+    return int(found.group(1)) + 1 if found and int(found.group(1)) <= LONGEST_WAIT else None
+
+
 def _post(base, key, body):
     headers = {"Content-Type": "application/json", "User-Agent": "stack-radar"}
     if key:
@@ -57,10 +71,10 @@ def _post(base, key, body):
             with urllib.request.urlopen(request, timeout=900) as response:
                 return json.load(response)["choices"][0]["message"].get("content")
         except urllib.error.HTTPError as error:
-            wait = error.headers.get("Retry-After", "")
-            if attempt == 2 or error.code != 429 or not wait.isdigit() or int(wait) > LONGEST_WAIT:
+            wait = _wait(error)
+            if attempt == 2 or wait is None:
                 raise
-            time.sleep(int(wait) + 1)
+            time.sleep(wait)
 
 
 def chat(messages):

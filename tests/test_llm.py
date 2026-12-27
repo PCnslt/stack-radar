@@ -13,8 +13,8 @@ def reply(text):
     return io.BytesIO(json.dumps({"choices": [{"message": {"content": text}}]}).encode())
 
 
-def refused(code, headers=None):
-    return urllib.error.HTTPError("u", code, "", headers or {}, None)
+def refused(code, headers=None, body=""):
+    return urllib.error.HTTPError("u", code, "", headers or {}, io.BytesIO(body.encode()))
 
 
 class Chat(unittest.TestCase):
@@ -53,6 +53,13 @@ class Chat(unittest.TestCase):
         self.assertEqual((result[0], len(asked), self.waits), ("hi", 2, [8]))
         result, asked = self.call(env, refused(429, {"Retry-After": "7000"}))
         self.assertEqual((result, len(asked), self.waits), (None, 1, []))
+
+    def test_reads_geminis_own_wait_time(self):
+        env = {"GEMINI_API_KEY": "a", "GEMINI_MODELS": "g"}
+        _, asked = self.call(env, refused(429, body='{"retryDelay": "11.5s"}'), reply("hi"))
+        self.assertEqual((len(asked), self.waits), (2, [12]))
+        _, asked = self.call(env, refused(429, body='{"quotaId": "RequestsPerDay", "retryDelay": "11s"}'))
+        self.assertEqual((len(asked), self.waits), (1, []))
 
     def test_empty_or_broken_answers_move_on(self):
         env = {"GEMINI_API_KEY": "a", "GEMINI_MODELS": "one two three"}

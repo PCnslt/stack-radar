@@ -1,0 +1,52 @@
+[
+  {
+    "repo": "vortex-data/vortex",
+    "base": "develop",
+    "send": "auto",
+    "sign_off": true,
+    "rule": {
+      "file": "docs/project/contributing.md",
+      "quote": "AI agents (bots, scheduled actions, etc.) are permitted to: - Open pull requests, with a human assigned as the responsible party.",
+      "url": "https://docs.vortex.dev/project/contributing#ai-assistance"
+    },
+    "issues": "label:bug -label:fuzzer -label:ext/duckdb",
+    "image": "rust:1.100",
+    "env": {"CARGO_TARGET_DIR": "/build"},
+    "setup": [
+      "cargo fetch --locked",
+      "rustup toolchain install --profile minimal -c rustfmt $(grep -oP 'NIGHTLY_TOOLCHAIN: \\K\\S+' .github/workflows/ci.yml)"
+    ],
+    "test": "cargo test --locked --offline {args}",
+    "args": "(?P<target>-p vortex(?!-duckdb|-cuda|-python)[a-z-]*)( [\\w:]+)?",
+    "example": "-p vortex-array name_of_test",
+    "failed": "test result: FAILED",
+    "passed": "test result: ok\\. [1-9]",
+    "format": "cargo +$(grep -oP 'NIGHTLY_TOOLCHAIN: \\K\\S+' .github/workflows/ci.yml) fmt {target}",
+    "full": "cargo test --locked --offline {target}",
+    "checks": ["cargo clippy --locked --offline {target} --all-targets -- -D warnings"],
+    "sample": "-p vortex-error"
+  },
+  {
+    "repo": "aws-powertools/powertools-lambda-python",
+    "base": "develop",
+    "send": "hold",
+    "rule": {
+      "file": "CONTRIBUTING.md",
+      "quote": "Verify the change yourself and describe how.",
+      "url": "https://github.com/aws-powertools/powertools-lambda-python/blob/develop/CONTRIBUTING.md#ai-assisted-contributions"
+    },
+    "issues": "label:bug -label:triage",
+    "image": "python:3.13",
+    "env": {"UV_PROJECT_ENVIRONMENT": "/build", "PYTHONDONTWRITEBYTECODE": "1"},
+    "setup": ["pip install -q uv", "make dev-quality-code"],
+    "test": "uv run --locked --offline pytest {args}",
+    "args": "tests/(unit|functional)/[\\w/]+\\.py(::\\w+)*",
+    "example": "tests/unit/test_lru_cache.py::test_name",
+    "failed": "\\d+ failed",
+    "passed": "[1-9]\\d* passed",
+    "format": "uv run --locked --offline ruff format aws_lambda_powertools tests",
+    "full": "uv run --locked --offline pytest -q tests/unit",
+    "checks": ["uv run --locked --offline ruff check aws_lambda_powertools tests"],
+    "sample": "tests/unit/test_lru_cache.py"
+  }
+]
