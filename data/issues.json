@@ -1,0 +1,170 @@
+[
+  {
+    "project": "aws-powertools/powertools-lambda-python",
+    "number": 4928,
+    "title": "Feature request: add exception handlers return types to OpenAPI responses",
+    "url": "https://github.com/aws-powertools/powertools-lambda-python/issues/4928",
+    "opened": "2024-08-12",
+    "comments": 9
+  },
+  {
+    "project": "aws-powertools/powertools-lambda-python",
+    "number": 1615,
+    "title": "Feature request: add support for large message handling (SQS, SNS, EventBridge, etc.)",
+    "url": "https://github.com/aws-powertools/powertools-lambda-python/issues/1615",
+    "opened": "2022-10-19",
+    "comments": 13
+  },
+  {
+    "project": "Farama-Foundation/Gymnasium",
+    "number": 846,
+    "title": "[Proposal] Add Tutorials for MuJoCo based environments (contributors welcome)",
+    "url": "https://github.com/Farama-Foundation/Gymnasium/issues/846",
+    "opened": "2023-12-16",
+    "comments": 12
+  },
+  {
+    "project": "Farama-Foundation/Gymnasium",
+    "number": 9,
+    "title": "[Proposal] Add strict type hinting for core.py and spaces",
+    "url": "https://github.com/Farama-Foundation/Gymnasium/issues/9",
+    "opened": "2022-09-11",
+    "comments": 5
+  },
+  {
+    "project": "micrometer-metrics/micrometer",
+    "number": 5469,
+    "title": "Support Datadog HTTP API v2",
+    "url": "https://github.com/micrometer-metrics/micrometer/issues/5469",
+    "opened": "2024-09-10",
+    "comments": 8
+  },
+  {
+    "project": "micrometer-metrics/micrometer",
+    "number": 4982,
+    "title": "Remove duplicated Spring Boot configuration properties documentation",
+    "url": "https://github.com/micrometer-metrics/micrometer/issues/4982",
+    "opened": "2024-04-22",
+    "comments": 4
+  },
+  {
+    "project": "micrometer-metrics/micrometer",
+    "number": 3150,
+    "title": "Proper CUMULATIVE metrics option in StackdriverMeterRegistry",
+    "url": "https://github.com/micrometer-metrics/micrometer/issues/3150",
+    "opened": "2022-04-28",
+    "comments": 9
+  },
+  {
+    "project": "micrometer-metrics/micrometer",
+    "number": 2058,
+    "title": "elastic - allow specifying index life cycle management policy",
+    "url": "https://github.com/micrometer-metrics/micrometer/issues/2058",
+    "opened": "2020-05-06",
+    "comments": 6
+  },
+  {
+    "project": "micrometer-metrics/micrometer",
+    "number": 1784,
+    "title": "micrometer cloudwatch should publish StatisticSet when any aggregations are done client side.",
+    "url": "https://github.com/micrometer-metrics/micrometer/issues/1784",
+    "opened": "2020-01-10",
+    "comments": 4
+  },
+  {
+    "project": "micrometer-metrics/micrometer",
+    "number": 1700,
+    "title": "Cache metrics for http clients",
+    "url": "https://github.com/micrometer-metrics/micrometer/issues/1700",
+    "opened": "2019-11-11",
+    "comments": 3
+  },
+  {
+    "project": "micrometer-metrics/micrometer",
+    "number": 1252,
+    "title": "StatsdMeterRegistry doesn't renew resolved ip address on DNS change",
+    "url": "https://github.com/micrometer-metrics/micrometer/issues/1252",
+    "opened": "2019-02-27",
+    "comments": 18
+  },
+  {
+    "project": "ros-navigation/navigation2",
+    "number": 6843,
+    "title": "Use Twist from the Odom Smoother in Nav2 Controller rather than Raw Twist",
+    "url": "https://github.com/ros-navigation/navigation2/issues/6843",
+    "opened": "2026-11-24",
+    "comments": 1
+  },
+  {
+    "project": "ros-navigation/navigation2",
+    "number": 6349,
+    "title": "Run thread/address sanitizers in Nav2 System Tests CI",
+    "url": "https://github.com/ros-navigation/navigation2/issues/6349",
+    "opened": "2026-08-12",
+    "comments": 5
+  },
+  {
+    "project": "ros-navigation/navigation2",
+    "number": 5082,
+    "title": "Nav2 Route Server Improvements",
+    "url": "https://github.com/ros-navigation/navigation2/issues/5082",
+    "opened": "2025-04-12",
+    "comments": 21
+  },
+  {
+    "project": "ros-navigation/navigation2",
+    "number": 5037,
+    "title": "Constrain distance from robot to path: helper function, Controller feedback, BT condition node, DWB/MPPI Controller Critics, Possible Costmap Layer Constraint for other controllers",
+    "url": "https://github.com/ros-navigation/navigation2/issues/5037",
+    "opened": "2025-04-01",
+    "comments": 15
+  },
+  {
+    "project": "ros-navigation/navigation2",
+    "number": 4865,
+    "title": "[Graceful Controller] Additional Controller Techniques - Experimentation",
+    "url": "https://github.com/ros-navigation/navigation2/issues/4865",
+    "opened": "2025-01-18",
+    "comments": 47
+  },
+  {
+    "project": "ros-navigation/navigation2",
+    "number": 2598,
+    "title": "Evaluate Fuse as a RL replacement & consider other alternatives",
+    "url": "https://github.com/ros-navigation/navigation2/issues/2598",
+    "opened": "2021-10-13",
+    "comments": 12
+  },
+  {
+    "project": "SeleniumHQ/selenium",
+    "number": 13995,
+    "title": "[🚀 Feature]: Implement Navigation Commands with BiDi",
+    "url": "https://github.com/SeleniumHQ/selenium/issues/13995",
+    "opened": "2024-05-21",
+    "comments": 6
+  },
+  {
+    "project": "spring-projects/spring-ai",
+    "number": 1165,
+    "title": "Support for Azure Cognitive Services Speech SDK",
+    "url": "https://github.com/spring-projects/spring-ai/issues/1165",
+    "opened": "2024-08-05",
+    "comments": 11
+  },
+  {
+    "project": "spring-projects/spring-security",
+    "number": 18443,
+    "title": "Remove javadoc warnings",
+    "url": "https://github.com/spring-projects/spring-security/issues/18443",
+    "opened": "2026-01-09",
+    "comments": 2
+  },
+  {
+    "project": "testcontainers/testcontainers-java",
+    "number": 1167,
+    "title": "Consolidate code snippets from the docs and `/examples` folder",
+    "url": "https://github.com/testcontainers/testcontainers-java/issues/1167",
+    "opened": "2019-01-20",
+    "comments": 10
+  }
+]

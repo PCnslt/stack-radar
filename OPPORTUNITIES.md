@@ -1,0 +1,27 @@
+# Open issues looking for help
+
+Unassigned issues with no linked pull request, labelled for outside contributors and active in the last 90 days, from the projects in [`projects.json`](projects.json). Updated automatically.
+
+| Project | Issue | Opened | Comments | Guides that mention AI |
+| --- | --- | --- | --- | --- |
+| aws-powertools/powertools-lambda-python | [#4928](https://github.com/aws-powertools/powertools-lambda-python/issues/4928) Feature request: add exception handlers return types to OpenAPI responses | 2024-08-12 | 9 | [CONTRIBUTING.md](https://github.com/aws-powertools/powertools-lambda-python/blob/HEAD/CONTRIBUTING.md), [AGENTS.md](https://github.com/aws-powertools/powertools-lambda-python/blob/HEAD/AGENTS.md) |
+| aws-powertools/powertools-lambda-python | [#1615](https://github.com/aws-powertools/powertools-lambda-python/issues/1615) Feature request: add support for large message handling (SQS, SNS, EventBridge, etc.) | 2022-10-19 | 13 | [CONTRIBUTING.md](https://github.com/aws-powertools/powertools-lambda-python/blob/HEAD/CONTRIBUTING.md), [AGENTS.md](https://github.com/aws-powertools/powertools-lambda-python/blob/HEAD/AGENTS.md) |
+| Farama-Foundation/Gymnasium | [#846](https://github.com/Farama-Foundation/Gymnasium/issues/846) \[Proposal\] Add Tutorials for MuJoCo based environments (contributors welcome) | 2023-12-16 | 12 | [AGENTS.md](https://github.com/Farama-Foundation/Gymnasium/blob/HEAD/AGENTS.md) |
+| Farama-Foundation/Gymnasium | [#9](https://github.com/Farama-Foundation/Gymnasium/issues/9) \[Proposal\] Add strict type hinting for core.py and spaces | 2022-09-11 | 5 | [AGENTS.md](https://github.com/Farama-Foundation/Gymnasium/blob/HEAD/AGENTS.md) |
+| micrometer-metrics/micrometer | [#5469](https://github.com/micrometer-metrics/micrometer/issues/5469) Support Datadog HTTP API v2 | 2024-09-10 | 8 | none found |
+| micrometer-metrics/micrometer | [#4982](https://github.com/micrometer-metrics/micrometer/issues/4982) Remove duplicated Spring Boot configuration properties documentation | 2024-04-22 | 4 | none found |
+| micrometer-metrics/micrometer | [#3150](https://github.com/micrometer-metrics/micrometer/issues/3150) Proper CUMULATIVE metrics option in StackdriverMeterRegistry | 2022-04-28 | 9 | none found |
+| micrometer-metrics/micrometer | [#2058](https://github.com/micrometer-metrics/micrometer/issues/2058) elastic - allow specifying index life cycle management policy | 2020-05-06 | 6 | none found |
+| micrometer-metrics/micrometer | [#1784](https://github.com/micrometer-metrics/micrometer/issues/1784) micrometer cloudwatch should publish StatisticSet when any aggregations are done client side. | 2020-01-10 | 4 | none found |
+| micrometer-metrics/micrometer | [#1700](https://github.com/micrometer-metrics/micrometer/issues/1700) Cache metrics for http clients | 2019-11-11 | 3 | none found |
+| micrometer-metrics/micrometer | [#1252](https://github.com/micrometer-metrics/micrometer/issues/1252) StatsdMeterRegistry doesn't renew resolved ip address on DNS change | 2019-02-27 | 18 | none found |
+| ros-navigation/navigation2 | [#6843](https://github.com/ros-navigation/navigation2/issues/6843) Use Twist from the Odom Smoother in Nav2 Controller rather than Raw Twist | 2026-11-24 | 1 | none found |
+| ros-navigation/navigation2 | [#6349](https://github.com/ros-navigation/navigation2/issues/6349) Run thread/address sanitizers in Nav2 System Tests CI | 2026-08-12 | 5 | none found |
+| ros-navigation/navigation2 | [#5082](https://github.com/ros-navigation/navigation2/issues/5082) Nav2 Route Server Improvements | 2025-04-12 | 21 | none found |
+| ros-navigation/navigation2 | [#5037](https://github.com/ros-navigation/navigation2/issues/5037) Constrain distance from robot to path: helper function, Controller feedback, BT condition node, DWB/MPPI Controller Critics, Possible Costmap Layer Constraint for other controllers | 2025-04-01 | 15 | none found |
+| ros-navigation/navigation2 | [#4865](https://github.com/ros-navigation/navigation2/issues/4865) \[Graceful Controller\] Additional Controller Techniques - Experimentation | 2025-01-18 | 47 | none found |
+| ros-navigation/navigation2 | [#2598](https://github.com/ros-navigation/navigation2/issues/2598) Evaluate Fuse as a RL replacement & consider other alternatives | 2021-10-13 | 12 | none found |
+| SeleniumHQ/selenium | [#13995](https://github.com/SeleniumHQ/selenium/issues/13995) \[🚀 Feature\]: Implement Navigation Commands with BiDi | 2024-05-21 | 6 | [CONTRIBUTING.md](https://github.com/SeleniumHQ/selenium/blob/HEAD/CONTRIBUTING.md), [AGENTS.md](https://github.com/SeleniumHQ/selenium/blob/HEAD/AGENTS.md) |
+| spring-projects/spring-ai | [#1165](https://github.com/spring-projects/spring-ai/issues/1165) Support for Azure Cognitive Services Speech SDK | 2024-08-05 | 11 | [CONTRIBUTING.md](https://github.com/spring-projects/spring-ai/blob/HEAD/CONTRIBUTING.md), [AGENTS.md](https://github.com/spring-projects/spring-ai/blob/HEAD/AGENTS.md) |
+| spring-projects/spring-security | [#18443](https://github.com/spring-projects/spring-security/issues/18443) Remove javadoc warnings | 2026-01-09 | 2 | none found |
+| testcontainers/testcontainers-java | [#1167](https://github.com/testcontainers/testcontainers-java/issues/1167) Consolidate code snippets from the docs and \`/examples\` folder | 2019-01-20 | 10 | [AGENTS.md](https://github.com/testcontainers/testcontainers-java/blob/HEAD/AGENTS.md) |
