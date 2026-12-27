@@ -1,6 +1,8 @@
+import io
 import json
 import tempfile
 import unittest
+import urllib.error
 from datetime import date
 from pathlib import Path
 from unittest import mock
@@ -24,6 +26,17 @@ class Notes(unittest.TestCase):
         text = "* Fix retry by @bob in https://github.com/o/r/pull/1\n* Add [flag](https://x.y) by @al in #22"
         self.assertEqual(notes.clean(text), "* Fix retry\n* Add flag")
 
+    def test_tries_the_next_model_then_gives_up(self):
+        env = {"LLM_API_KEY": "k", "LLM_BASE_URL": "https://example.com/v1/", "LLM_MODELS": "first second"}
+        reply = io.BytesIO(json.dumps({"choices": [{"message": {"content": "- Hi"}}]}).encode())
+        busy = urllib.error.HTTPError("u", 429, "", {}, None)
+        with mock.patch.dict(notes.os.environ, env), \
+                mock.patch.object(notes.urllib.request, "urlopen", side_effect=[busy, reply, busy, busy]) as opened:
+            self.assertEqual(notes.ask("x"), ("- Hi", "second"))
+            self.assertEqual(opened.call_args.args[0].full_url, "https://example.com/v1/chat/completions")
+            with self.assertRaises(notes.Unavailable):
+                notes.ask("x")
+
     def test_writes_once_and_biggest_first(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
@@ -37,7 +50,7 @@ class Notes(unittest.TestCase):
             listing = [{"tag_name": f"v{v}", "body": "word " * 100, "html_url": "h"} for v in ("1.0.1", "2.0.0", "1.1.0")]
             saved = []
             with mock.patch.object(notes.sources, "fetch_json", return_value=listing), \
-                    mock.patch.object(notes, "ask", return_value="- One\n- Two"):
+                    mock.patch.object(notes, "ask", return_value=("- One\n- Two", "test-model")):
                 notes.run(root, date(2026, 1, 14), saved.append)
                 self.assertEqual(saved, ["Summarize B 2.0.0", "Summarize C 1.1.0", "Summarize A 1.0.1"])
                 notes.run(root, date(2026, 1, 14), saved.append)

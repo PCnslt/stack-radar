@@ -124,7 +124,7 @@ A GitHub Actions job checks the official registries (Maven Central, PyPI, npm an
 
 ## Release notes in short
 
-[`notes/`](notes) holds short summaries of recent release notes. An open AI model writes them inside the GitHub Actions job, with no paid service. Each summary links to the official notes, and any bullet with a version number or quoted code name missing from those notes is dropped.
+[`notes/`](notes) holds short summaries of recent release notes. A free AI model writes them: Google Gemini when a key is set, otherwise a small open model inside the GitHub Actions job. Each file names the model that wrote it. Each summary links to the official notes, and any bullet with a version number or quoted code name missing from those notes is dropped.
 
 ## Where help is wanted
 
@@ -142,6 +142,21 @@ A GitHub Actions job checks the official registries (Maven Central, PyPI, npm an
 | [`radar/`](radar) | The Python code, standard library only |
 
 Pre-releases, yanked packages and deprecated versions are skipped. Only a new highest version triggers an update, so a patch to an older release line does not.
+
+## Looking after it
+
+Everything runs in GitHub Actions. There is no server and no paid service.
+
+| To do this | Go here |
+| --- | --- |
+| See whether it is working | The **Actions** tab. A green tick is a good run, and a red cross opens the error |
+| Run it now | **Actions**, pick **Radar** or **Notes**, then **Run workflow** |
+| Pause or resume it | **Actions**, pick the workflow, then the **...** menu and **Disable workflow** or **Enable workflow** |
+| Add or replace the Gemini key | **Settings**, **Secrets and variables**, **Actions**, secret `GEMINI_API_KEY`. Get a key at [aistudio.google.com/apikey](https://aistudio.google.com/apikey) |
+| Use other Gemini models | The same page, **Variables** tab, variable `LLM_MODELS`: model names separated by spaces, tried in order |
+| Change what is watched | Edit `watchlist.json` or `projects.json` |
+
+If the key is missing, out of quota or revoked, the job switches to the local model by itself. Leave billing off in the Google project and the key cannot cost anything.
 
 ## Run it yourself
 
