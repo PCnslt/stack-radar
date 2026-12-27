@@ -1,0 +1,70 @@
+{
+  "Java & Spring": [
+    {"source": "maven", "id": "org.springframework.boot:spring-boot", "name": "Spring Boot"},
+    {"source": "maven", "id": "org.springframework:spring-core", "name": "Spring Framework"},
+    {"source": "maven", "id": "org.springframework.security:spring-security-core", "name": "Spring Security"},
+    {"source": "maven", "id": "org.springframework.ai:spring-ai-client-chat", "name": "Spring AI"},
+    {"source": "maven", "id": "org.hibernate.orm:hibernate-core", "name": "Hibernate ORM"},
+    {"source": "maven", "id": "com.fasterxml.jackson.core:jackson-databind", "name": "Jackson Databind"},
+    {"source": "maven", "id": "org.projectlombok:lombok", "name": "Lombok"},
+    {"source": "maven", "id": "org.apache.kafka:kafka-clients", "name": "Kafka Clients"},
+    {"source": "maven", "id": "io.micrometer:micrometer-core", "name": "Micrometer"},
+    {"source": "maven", "id": "dev.langchain4j:langchain4j", "name": "LangChain4j"}
+  ],
+  "Testing": [
+    {"source": "npm", "id": "playwright", "name": "Playwright"},
+    {"source": "npm", "id": "cypress", "name": "Cypress"},
+    {"source": "npm", "id": "@cucumber/cucumber", "name": "Cucumber.js"},
+    {"source": "npm", "id": "vitest", "name": "Vitest"},
+    {"source": "maven", "id": "org.seleniumhq.selenium:selenium-java", "name": "Selenium Java"},
+    {"source": "maven", "id": "org.junit.jupiter:junit-jupiter", "name": "JUnit Jupiter"},
+    {"source": "maven", "id": "org.testcontainers:testcontainers", "name": "Testcontainers Java"},
+    {"source": "maven", "id": "io.rest-assured:rest-assured", "name": "REST Assured"},
+    {"source": "maven", "id": "org.mockito:mockito-core", "name": "Mockito"},
+    {"source": "pypi", "id": "pytest", "name": "pytest"},
+    {"source": "pypi", "id": "locust", "name": "Locust"}
+  ],
+  "AI & LLMs": [
+    {"source": "pypi", "id": "anthropic", "name": "Anthropic Python SDK"},
+    {"source": "pypi", "id": "openai", "name": "OpenAI Python SDK"},
+    {"source": "pypi", "id": "langchain", "name": "LangChain"},
+    {"source": "pypi", "id": "langgraph", "name": "LangGraph"},
+    {"source": "pypi", "id": "transformers", "name": "Transformers"},
+    {"source": "pypi", "id": "huggingface-hub", "name": "Hugging Face Hub"},
+    {"source": "pypi", "id": "torch", "name": "PyTorch"},
+    {"source": "pypi", "id": "mcp", "name": "MCP Python SDK"}
+  ],
+  "AWS & infrastructure": [
+    {"source": "pypi", "id": "boto3", "name": "boto3"},
+    {"source": "npm", "id": "aws-cdk-lib", "name": "AWS CDK"},
+    {"source": "npm", "id": "@aws-sdk/client-s3", "name": "AWS SDK for JavaScript (S3)"},
+    {"source": "maven", "id": "software.amazon.awssdk:bom", "name": "AWS SDK for Java 2.x"},
+    {"source": "pypi", "id": "localstack", "name": "LocalStack"},
+    {"source": "github", "id": "hashicorp/terraform", "name": "Terraform"}
+  ],
+  "Web": [
+    {"source": "npm", "id": "@angular/core", "name": "Angular"},
+    {"source": "npm", "id": "typescript", "name": "TypeScript"},
+    {"source": "npm", "id": "vite", "name": "Vite"},
+    {"source": "npm", "id": "react", "name": "React"},
+    {"source": "npm", "id": "react-native", "name": "React Native"}
+  ],
+  "Data & trading": [
+    {"source": "pypi", "id": "pandas", "name": "pandas"},
+    {"source": "pypi", "id": "numpy", "name": "NumPy"},
+    {"source": "pypi", "id": "polars", "name": "Polars"},
+    {"source": "pypi", "id": "streamlit", "name": "Streamlit"},
+    {"source": "pypi", "id": "yfinance", "name": "yfinance"},
+    {"source": "pypi", "id": "alpaca-py", "name": "alpaca-py"}
+  ],
+  "Robotics & drones": [
+    {"source": "pypi", "id": "pymavlink", "name": "pymavlink"},
+    {"source": "pypi", "id": "mavsdk", "name": "MAVSDK Python"},
+    {"source": "pypi", "id": "gymnasium", "name": "Gymnasium"},
+    {"source": "pypi", "id": "opencv-python", "name": "OpenCV Python"},
+    {"source": "pypi", "id": "mujoco", "name": "MuJoCo"},
+    {"source": "github", "id": "PX4/PX4-Autopilot", "name": "PX4 Autopilot"},
+    {"source": "github", "id": "mavlink/qgroundcontrol", "name": "QGroundControl"},
+    {"source": "github", "id": "ros-navigation/navigation2", "name": "Nav2 (ROS 2)"}
+  ]
+}

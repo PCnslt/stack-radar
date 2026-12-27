@@ -1,0 +1,46 @@
+name: Radar
+
+on:
+  schedule:
+    # Four checks a day, away from the busy top of the hour.
+    - cron: "41 3,11,17,23 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["radar/**", "tests/**", "watchlist.json", ".github/workflows/radar.yml"]
+
+permissions:
+  contents: write
+
+concurrency: radar
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TZ: America/New_York
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Test
+        run: python -m unittest
+      - name: Check for new releases
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GIT_AUTHOR_NAME: PCnslt
+          GIT_AUTHOR_EMAIL: 97403801+PCnslt@users.noreply.github.com
+          # The committer shows that automation made the commit.
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: python -m radar --commit
+      - name: Push
+        if: always()
+        env:
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: |
+          git pull --rebase --quiet origin main
+          git push --quiet origin HEAD:main
