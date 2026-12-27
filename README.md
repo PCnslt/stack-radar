@@ -124,7 +124,7 @@ A GitHub Actions job checks the official registries (Maven Central, PyPI, npm an
 
 ## Release notes in short
 
-[`notes/`](notes) holds short summaries of recent release notes. A free AI model writes them: Google Gemini when a key is set, otherwise a small open model inside the GitHub Actions job. Each file names the model that wrote it. Each summary links to the official notes, and any bullet with a version number or quoted code name missing from those notes is dropped.
+[`notes/`](notes) holds short summaries of recent release notes. A free AI model writes them. The job tries Google Gemini, then Groq, then OpenRouter, using only the services whose key is set, and finally a small open model inside the GitHub Actions job. Each file names the model that wrote it. Each summary links to the official notes, and any bullet with a version number or quoted code name missing from those notes is dropped.
 
 ## Where help is wanted
 
@@ -152,11 +152,11 @@ Everything runs in GitHub Actions. There is no server and no paid service.
 | See whether it is working | The **Actions** tab. A green tick is a good run, and a red cross opens the error |
 | Run it now | **Actions**, pick **Radar** or **Notes**, then **Run workflow** |
 | Pause or resume it | **Actions**, pick the workflow, then the **...** menu and **Disable workflow** or **Enable workflow** |
-| Add or replace the Gemini key | **Settings**, **Secrets and variables**, **Actions**, secret `GEMINI_API_KEY`. Get a key at [aistudio.google.com/apikey](https://aistudio.google.com/apikey) |
-| Use other Gemini models | The same page, **Variables** tab, variable `LLM_MODELS`: model names separated by spaces, tried in order |
+| Add or replace an AI key | **Settings**, **Secrets and variables**, **Actions**. Secrets `GEMINI_API_KEY` ([get one](https://aistudio.google.com/apikey)), `GROQ_API_KEY` ([get one](https://console.groq.com/keys)) and `OPENROUTER_API_KEY` ([get one](https://openrouter.ai/keys)). Each is optional |
+| Use other models | The same page, **Variables** tab: `GEMINI_MODELS`, `GROQ_MODELS` or `OPENROUTER_MODELS`, with model names separated by spaces, tried in order |
 | Change what is watched | Edit `watchlist.json` or `projects.json` |
 
-If the key is missing, out of quota or revoked, the job switches to the local model by itself. Leave billing off in the Google project and the key cannot cost anything.
+If a key is missing, out of quota or revoked, the job moves to the next service by itself, and to the local model last. Leave billing off in the Google project and stay on Groq's free plan, and the keys cannot cost anything. Paid OpenRouter models are never used.
 
 ## Run it yourself
 

@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["radar/notes.py", ".github/workflows/notes.yml"]
+    paths: ["radar/notes.py", "radar/llm.py", ".github/workflows/notes.yml"]
 
 permissions:
   contents: write
@@ -31,20 +31,17 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
-      - name: Summarize with the hosted model
+      - name: Summarize with a hosted model
         id: hosted
         env:
-          LLM_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          LLM_BASE_URL: https://generativelanguage.googleapis.com/v1beta/openai
-          # Tried in this order. All are on Google's free tier.
-          LLM_MODELS: ${{ vars.LLM_MODELS || 'gemini-helium gemini-4-hydrogen gemini-3.8-flash' }}
-        run: |
-          if [ -z "$LLM_API_KEY" ]; then
-            echo "No GEMINI_API_KEY secret, using the local model."
-            echo "fallback=true" >> "$GITHUB_OUTPUT"
-          else
-            python -m radar.notes --commit
-          fi
+          # Tried in this order. A service without a key is skipped.
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODELS: ${{ vars.GEMINI_MODELS }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GROQ_MODELS: ${{ vars.GROQ_MODELS }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODELS: ${{ vars.OPENROUTER_MODELS }}
+        run: python -m radar.notes --commit
       - name: Restore the local model
         if: steps.hosted.outputs.fallback == 'true'
         uses: actions/cache@v6
@@ -69,10 +66,8 @@ jobs:
       - name: Summarize with the local model
         if: steps.hosted.outputs.fallback == 'true'
         env:
-          LOCAL_MODEL_NAME: Qwen3.5 4B
+          LLM_LOCAL: Qwen3.5 4B
         run: python -m radar.notes --commit
       - name: Push
         if: always()
-        run: |
-          git pull --rebase --quiet origin main
-          git push --quiet origin HEAD:main
+        run: sh .github/push.sh
