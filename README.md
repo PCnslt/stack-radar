@@ -9,6 +9,7 @@ A GitHub Actions job checks the official registries (Maven Central, PyPI, npm an
 
 | Date | Project | Version | Update |
 | --- | --- | --- | --- |
+| 2026-12-29 | Locust | [2.49.0](https://pypi.org/project/locust/2.49.0/) | minor |
 | 2026-12-28 | AWS CDK | [2.280.0](https://www.npmjs.com/package/aws-cdk-lib/v/2.280.0) | minor |
 | 2026-12-28 | AWS SDK for Java 2.x | [2.61.8](https://central.sonatype.com/artifact/software.amazon.awssdk/bom/2.61.8) | patch |
 | 2026-12-28 | AWS SDK for JavaScript (S3) | [3.1198.0](https://www.npmjs.com/package/@aws-sdk/client-s3/v/3.1198.0) | minor |
@@ -30,13 +31,6 @@ A GitHub Actions job checks the official registries (Maven Central, PyPI, npm an
 | 2026-12-22 | LangGraph | [1.3.6](https://pypi.org/project/langgraph/1.3.6/) | patch |
 | 2026-12-22 | MAVSDK Python | [4.7.0](https://pypi.org/project/mavsdk/4.7.0/) | minor |
 | 2026-12-22 | OpenAI Python SDK | [3.75.0](https://pypi.org/project/openai/3.75.0/) | minor |
-| 2026-12-21 | Anthropic Python SDK | [2.24.0](https://pypi.org/project/anthropic/2.24.0/) | minor |
-| 2026-12-21 | AWS SDK for Java 2.x | [2.61.5](https://central.sonatype.com/artifact/software.amazon.awssdk/bom/2.61.5) | patch |
-| 2026-12-21 | AWS SDK for JavaScript (S3) | [3.1195.0](https://www.npmjs.com/package/@aws-sdk/client-s3/v/3.1195.0) | minor |
-| 2026-12-21 | boto3 | [1.45.6](https://pypi.org/project/boto3/1.45.6/) | patch |
-| 2026-12-21 | LangChain | [1.7.1](https://pypi.org/project/langchain/1.7.1/) | patch |
-| 2026-12-21 | Streamlit | [1.69.0](https://pypi.org/project/streamlit/1.69.0/) | minor |
-| 2026-12-21 | Vite | [8.4.5](https://www.npmjs.com/package/vite/v/8.4.5) | patch |
 
 ### Java & Spring
 
@@ -67,7 +61,7 @@ A GitHub Actions job checks the official registries (Maven Central, PyPI, npm an
 | REST Assured | [7.0.1](https://central.sonatype.com/artifact/io.rest-assured/rest-assured/7.0.1) | 2026-12-18 |
 | Mockito | [5.25.0](https://central.sonatype.com/artifact/org.mockito/mockito-core/5.25.0) | 2026-11-26 |
 | pytest | [9.2.0](https://pypi.org/project/pytest/9.2.0/) | 2026-10-27 |
-| Locust | [2.48.0](https://pypi.org/project/locust/2.48.0/) | 2026-12-02 |
+| Locust | [2.49.0](https://pypi.org/project/locust/2.49.0/) | 2026-12-29 |
 
 ### AI & LLMs
 

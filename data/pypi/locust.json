@@ -2,8 +2,14 @@
   "source": "pypi",
   "id": "locust",
   "name": "Locust",
+  "repo": "locustio/locust",
   "topic": "Testing",
   "releases": [
+    {
+      "version": "2.49.0",
+      "date": "2026-12-29",
+      "url": "https://pypi.org/project/locust/2.49.0/"
+    },
     {
       "version": "2.48.0",
       "date": "2026-12-02",
@@ -48,11 +54,6 @@
       "version": "2.46.1",
       "date": "2026-07-21",
       "url": "https://pypi.org/project/locust/2.46.1/"
-    },
-    {
-      "version": "2.46.0",
-      "date": "2026-07-19",
-      "url": "https://pypi.org/project/locust/2.46.0/"
     }
   ]
 }
