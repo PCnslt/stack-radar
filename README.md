@@ -10,6 +10,7 @@ A GitHub Actions job checks the official registries (Maven Central, PyPI, npm an
 | Date | Project | Version | Update |
 | --- | --- | --- | --- |
 | 2026-12-28 | AWS CDK | [2.280.0](https://www.npmjs.com/package/aws-cdk-lib/v/2.280.0) | minor |
+| 2026-12-28 | AWS SDK for JavaScript (S3) | [3.1198.0](https://www.npmjs.com/package/@aws-sdk/client-s3/v/3.1198.0) | minor |
 | 2026-12-28 | boto3 | [1.45.9](https://pypi.org/project/boto3/1.45.9/) | patch |
 | 2026-12-28 | LangChain4j | [1.25.1](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.25.1) | patch |
 | 2026-12-24 | Vite | [8.4.6](https://www.npmjs.com/package/vite/v/8.4.6) | patch |
@@ -85,7 +86,7 @@ A GitHub Actions job checks the official registries (Maven Central, PyPI, npm an
 | --- | --- | --- |
 | boto3 | [1.45.9](https://pypi.org/project/boto3/1.45.9/) | 2026-12-28 |
 | AWS CDK | [2.280.0](https://www.npmjs.com/package/aws-cdk-lib/v/2.280.0) | 2026-12-28 |
-| AWS SDK for JavaScript (S3) | [3.1197.0](https://www.npmjs.com/package/@aws-sdk/client-s3/v/3.1197.0) | 2026-12-23 |
+| AWS SDK for JavaScript (S3) | [3.1198.0](https://www.npmjs.com/package/@aws-sdk/client-s3/v/3.1198.0) | 2026-12-28 |
 | AWS SDK for Java 2.x | [2.61.7](https://central.sonatype.com/artifact/software.amazon.awssdk/bom/2.61.7) | 2026-12-23 |
 | LocalStack | [2026.8.2](https://pypi.org/project/localstack/2026.8.2/) | 2026-09-28 |
 | Terraform | [v1.17.3](https://github.com/hashicorp/terraform/releases/tag/v1.17.3) | 2026-12-02 |
