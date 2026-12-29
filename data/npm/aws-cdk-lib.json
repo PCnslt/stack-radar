@@ -2,8 +2,14 @@
   "source": "npm",
   "id": "aws-cdk-lib",
   "name": "AWS CDK",
+  "repo": "aws/aws-cdk",
   "topic": "AWS & infrastructure",
   "releases": [
+    {
+      "version": "2.280.0",
+      "date": "2026-12-28",
+      "url": "https://www.npmjs.com/package/aws-cdk-lib/v/2.280.0"
+    },
     {
       "version": "2.279.0",
       "date": "2026-12-11",
@@ -48,11 +54,6 @@
       "version": "2.271.0",
       "date": "2026-09-25",
       "url": "https://www.npmjs.com/package/aws-cdk-lib/v/2.271.0"
-    },
-    {
-      "version": "2.270.0",
-      "date": "2026-09-17",
-      "url": "https://www.npmjs.com/package/aws-cdk-lib/v/2.270.0"
     }
   ]
 }
