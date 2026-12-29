@@ -9,6 +9,7 @@ A GitHub Actions job checks the official registries (Maven Central, PyPI, npm an
 
 | Date | Project | Version | Update |
 | --- | --- | --- | --- |
+| 2026-12-28 | LangChain4j | [1.25.1](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.25.1) | patch |
 | 2026-12-24 | Vite | [8.4.6](https://www.npmjs.com/package/vite/v/8.4.6) | patch |
 | 2026-12-23 | AWS SDK for Java 2.x | [2.61.7](https://central.sonatype.com/artifact/software.amazon.awssdk/bom/2.61.7) | patch |
 | 2026-12-23 | AWS SDK for JavaScript (S3) | [3.1197.0](https://www.npmjs.com/package/@aws-sdk/client-s3/v/3.1197.0) | minor |
@@ -45,7 +46,7 @@ A GitHub Actions job checks the official registries (Maven Central, PyPI, npm an
 | Lombok | [1.18.48](https://central.sonatype.com/artifact/org.projectlombok/lombok/1.18.48) | 2026-09-01 |
 | Kafka Clients | [4.4.0](https://central.sonatype.com/artifact/org.apache.kafka/kafka-clients/4.4.0) | 2026-10-06 |
 | Micrometer | [1.18.1](https://central.sonatype.com/artifact/io.micrometer/micrometer-core/1.18.1) | 2026-12-17 |
-| LangChain4j | [1.25.0](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.25.0) | 2026-12-10 |
+| LangChain4j | [1.25.1](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.25.1) | 2026-12-28 |
 
 ### Testing
 
