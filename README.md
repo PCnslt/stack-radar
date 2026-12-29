@@ -14,6 +14,7 @@ A GitHub Actions job checks the official registries (Maven Central, PyPI, npm an
 | 2026-12-28 | AWS SDK for JavaScript (S3) | [3.1198.0](https://www.npmjs.com/package/@aws-sdk/client-s3/v/3.1198.0) | minor |
 | 2026-12-28 | boto3 | [1.45.9](https://pypi.org/project/boto3/1.45.9/) | patch |
 | 2026-12-28 | LangChain4j | [1.25.1](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.25.1) | patch |
+| 2026-12-28 | NumPy | [2.6.0](https://pypi.org/project/numpy/2.6.0/) | minor |
 | 2026-12-24 | Vite | [8.4.6](https://www.npmjs.com/package/vite/v/8.4.6) | patch |
 | 2026-12-23 | AWS SDK for Java 2.x | [2.61.7](https://central.sonatype.com/artifact/software.amazon.awssdk/bom/2.61.7) | patch |
 | 2026-12-23 | AWS SDK for JavaScript (S3) | [3.1197.0](https://www.npmjs.com/package/@aws-sdk/client-s3/v/3.1197.0) | minor |
@@ -107,7 +108,7 @@ A GitHub Actions job checks the official registries (Maven Central, PyPI, npm an
 | Project | Latest stable | Released |
 | --- | --- | --- |
 | pandas | [3.1.2](https://pypi.org/project/pandas/3.1.2/) | 2026-11-30 |
-| NumPy | [2.5.5](https://pypi.org/project/numpy/2.5.5/) | 2026-11-15 |
+| NumPy | [2.6.0](https://pypi.org/project/numpy/2.6.0/) | 2026-12-28 |
 | Polars | [2.2.0](https://pypi.org/project/polars/2.2.0/) | 2026-11-24 |
 | Streamlit | [1.69.0](https://pypi.org/project/streamlit/1.69.0/) | 2026-12-21 |
 | yfinance | [1.9.0](https://pypi.org/project/yfinance/1.9.0/) | 2026-12-17 |
