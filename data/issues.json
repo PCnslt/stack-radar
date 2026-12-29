@@ -89,19 +89,11 @@
   },
   {
     "project": "ros-navigation/navigation2",
-    "number": 6843,
-    "title": "Use Twist from the Odom Smoother in Nav2 Controller rather than Raw Twist",
-    "url": "https://github.com/ros-navigation/navigation2/issues/6843",
-    "opened": "2026-11-24",
-    "comments": 1
-  },
-  {
-    "project": "ros-navigation/navigation2",
     "number": 6349,
     "title": "Run thread/address sanitizers in Nav2 System Tests CI",
     "url": "https://github.com/ros-navigation/navigation2/issues/6349",
     "opened": "2026-08-12",
-    "comments": 5
+    "comments": 8
   },
   {
     "project": "ros-navigation/navigation2",

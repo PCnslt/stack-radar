@@ -15,8 +15,7 @@ Unassigned issues with no linked pull request, labelled for outside contributors
 | micrometer-metrics/micrometer | [#1784](https://github.com/micrometer-metrics/micrometer/issues/1784) micrometer cloudwatch should publish StatisticSet when any aggregations are done client side. | 2020-01-10 | 4 | none found |
 | micrometer-metrics/micrometer | [#1700](https://github.com/micrometer-metrics/micrometer/issues/1700) Cache metrics for http clients | 2019-11-11 | 3 | none found |
 | micrometer-metrics/micrometer | [#1252](https://github.com/micrometer-metrics/micrometer/issues/1252) StatsdMeterRegistry doesn't renew resolved ip address on DNS change | 2019-02-27 | 18 | none found |
-| ros-navigation/navigation2 | [#6843](https://github.com/ros-navigation/navigation2/issues/6843) Use Twist from the Odom Smoother in Nav2 Controller rather than Raw Twist | 2026-11-24 | 1 | none found |
-| ros-navigation/navigation2 | [#6349](https://github.com/ros-navigation/navigation2/issues/6349) Run thread/address sanitizers in Nav2 System Tests CI | 2026-08-12 | 5 | none found |
+| ros-navigation/navigation2 | [#6349](https://github.com/ros-navigation/navigation2/issues/6349) Run thread/address sanitizers in Nav2 System Tests CI | 2026-08-12 | 8 | none found |
 | ros-navigation/navigation2 | [#5082](https://github.com/ros-navigation/navigation2/issues/5082) Nav2 Route Server Improvements | 2025-04-12 | 21 | none found |
 | ros-navigation/navigation2 | [#5037](https://github.com/ros-navigation/navigation2/issues/5037) Constrain distance from robot to path: helper function, Controller feedback, BT condition node, DWB/MPPI Controller Critics, Possible Costmap Layer Constraint for other controllers | 2025-04-01 | 15 | none found |
 | ros-navigation/navigation2 | [#4865](https://github.com/ros-navigation/navigation2/issues/4865) \[Graceful Controller\] Additional Controller Techniques - Experimentation | 2025-01-18 | 47 | none found |
