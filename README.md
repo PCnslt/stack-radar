@@ -116,7 +116,7 @@ A GitHub Actions job checks the official registries (Maven Central, PyPI, npm an
 | Project | Latest stable | Released |
 | --- | --- | --- |
 | pymavlink | [2.4.50](https://pypi.org/project/pymavlink/2.4.50/) | 2026-09-24 |
-| MAVSDK Python | [4.7.0](https://pypi.org/project/mavsdk/4.7.0/) | 2026-12-22 |
+| MAVSDK Python | [4.8.0](https://pypi.org/project/mavsdk/4.8.0/) | 2026-12-30 |
 | Gymnasium | [1.4.0](https://pypi.org/project/gymnasium/1.4.0/) | 2026-10-05 |
 | OpenCV Python | [5.1.0.95](https://pypi.org/project/opencv-python/5.1.0.95/) | 2026-11-17 |
 | MuJoCo | [4.2.0](https://pypi.org/project/mujoco/4.2.0/) | 2026-12-16 |
