@@ -9,6 +9,7 @@ A GitHub Actions job checks the official registries (Maven Central, PyPI, npm an
 
 | Date | Project | Version | Update |
 | --- | --- | --- | --- |
+| 2026-12-29 | AWS SDK for Java 2.x | [2.61.9](https://central.sonatype.com/artifact/software.amazon.awssdk/bom/2.61.9) | patch |
 | 2026-12-29 | AWS SDK for JavaScript (S3) | [3.1199.0](https://www.npmjs.com/package/@aws-sdk/client-s3/v/3.1199.0) | minor |
 | 2026-12-29 | boto3 | [1.45.10](https://pypi.org/project/boto3/1.45.10/) | patch |
 | 2026-12-29 | Locust | [2.49.0](https://pypi.org/project/locust/2.49.0/) | minor |
@@ -85,7 +86,7 @@ A GitHub Actions job checks the official registries (Maven Central, PyPI, npm an
 | boto3 | [1.45.10](https://pypi.org/project/boto3/1.45.10/) | 2026-12-29 |
 | AWS CDK | [2.280.0](https://www.npmjs.com/package/aws-cdk-lib/v/2.280.0) | 2026-12-28 |
 | AWS SDK for JavaScript (S3) | [3.1199.0](https://www.npmjs.com/package/@aws-sdk/client-s3/v/3.1199.0) | 2026-12-29 |
-| AWS SDK for Java 2.x | [2.61.8](https://central.sonatype.com/artifact/software.amazon.awssdk/bom/2.61.8) | 2026-12-28 |
+| AWS SDK for Java 2.x | [2.61.9](https://central.sonatype.com/artifact/software.amazon.awssdk/bom/2.61.9) | 2026-12-29 |
 | LocalStack | [2026.8.2](https://pypi.org/project/localstack/2026.8.2/) | 2026-09-28 |
 | Terraform | [v1.17.3](https://github.com/hashicorp/terraform/releases/tag/v1.17.3) | 2026-12-02 |
 
