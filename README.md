@@ -9,6 +9,8 @@ A GitHub Actions job checks the official registries (Maven Central, PyPI, npm an
 
 | Date | Project | Version | Update |
 | --- | --- | --- | --- |
+| 2026-12-30 | LangChain4j | [1.26.0](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.26.0) | minor |
+| 2026-12-30 | MAVSDK Python | [4.8.0](https://pypi.org/project/mavsdk/4.8.0/) | minor |
 | 2026-12-29 | AWS SDK for Java 2.x | [2.61.9](https://central.sonatype.com/artifact/software.amazon.awssdk/bom/2.61.9) | patch |
 | 2026-12-29 | AWS SDK for JavaScript (S3) | [3.1199.0](https://www.npmjs.com/package/@aws-sdk/client-s3/v/3.1199.0) | minor |
 | 2026-12-29 | boto3 | [1.45.10](https://pypi.org/project/boto3/1.45.10/) | patch |
@@ -26,14 +28,6 @@ A GitHub Actions job checks the official registries (Maven Central, PyPI, npm an
 | 2026-12-23 | MCP Python SDK | [2.4.1](https://pypi.org/project/mcp/2.4.1/) | patch |
 | 2026-12-23 | OpenAI Python SDK | [3.76.0](https://pypi.org/project/openai/3.76.0/) | minor |
 | 2026-12-23 | OpenAI Python SDK | [3.76.1](https://pypi.org/project/openai/3.76.1/) | patch |
-| 2026-12-22 | Anthropic Python SDK | [2.25.0](https://pypi.org/project/anthropic/2.25.0/) | minor |
-| 2026-12-22 | AWS SDK for Java 2.x | [2.61.6](https://central.sonatype.com/artifact/software.amazon.awssdk/bom/2.61.6) | patch |
-| 2026-12-22 | AWS SDK for JavaScript (S3) | [3.1196.0](https://www.npmjs.com/package/@aws-sdk/client-s3/v/3.1196.0) | minor |
-| 2026-12-22 | boto3 | [1.45.7](https://pypi.org/project/boto3/1.45.7/) | patch |
-| 2026-12-22 | Cypress | [16.7.0](https://www.npmjs.com/package/cypress/v/16.7.0) | minor |
-| 2026-12-22 | LangGraph | [1.3.6](https://pypi.org/project/langgraph/1.3.6/) | patch |
-| 2026-12-22 | MAVSDK Python | [4.7.0](https://pypi.org/project/mavsdk/4.7.0/) | minor |
-| 2026-12-22 | OpenAI Python SDK | [3.75.0](https://pypi.org/project/openai/3.75.0/) | minor |
 
 ### Java & Spring
 
@@ -48,7 +42,7 @@ A GitHub Actions job checks the official registries (Maven Central, PyPI, npm an
 | Lombok | [1.18.48](https://central.sonatype.com/artifact/org.projectlombok/lombok/1.18.48) | 2026-09-01 |
 | Kafka Clients | [4.4.0](https://central.sonatype.com/artifact/org.apache.kafka/kafka-clients/4.4.0) | 2026-10-06 |
 | Micrometer | [1.18.1](https://central.sonatype.com/artifact/io.micrometer/micrometer-core/1.18.1) | 2026-12-17 |
-| LangChain4j | [1.25.1](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.25.1) | 2026-12-28 |
+| LangChain4j | [1.26.0](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.26.0) | 2026-12-30 |
 
 ### Testing
 
