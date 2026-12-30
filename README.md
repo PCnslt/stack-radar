@@ -9,6 +9,7 @@ A GitHub Actions job checks the official registries (Maven Central, PyPI, npm an
 
 | Date | Project | Version | Update |
 | --- | --- | --- | --- |
+| 2026-12-30 | Hugging Face Hub | [2.9.0](https://pypi.org/project/huggingface-hub/2.9.0/) | minor |
 | 2026-12-30 | LangChain4j | [1.26.0](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.26.0) | minor |
 | 2026-12-30 | MAVSDK Python | [4.8.0](https://pypi.org/project/mavsdk/4.8.0/) | minor |
 | 2026-12-29 | AWS SDK for Java 2.x | [2.61.9](https://central.sonatype.com/artifact/software.amazon.awssdk/bom/2.61.9) | patch |
@@ -69,7 +70,7 @@ A GitHub Actions job checks the official registries (Maven Central, PyPI, npm an
 | LangChain | [1.7.1](https://pypi.org/project/langchain/1.7.1/) | 2026-12-21 |
 | LangGraph | [1.3.6](https://pypi.org/project/langgraph/1.3.6/) | 2026-12-22 |
 | Transformers | [5.27.1](https://pypi.org/project/transformers/5.27.1/) | 2026-12-11 |
-| Hugging Face Hub | [2.8.0](https://pypi.org/project/huggingface-hub/2.8.0/) | 2026-12-17 |
+| Hugging Face Hub | [2.9.0](https://pypi.org/project/huggingface-hub/2.9.0/) | 2026-12-30 |
 | PyTorch | [2.16.0](https://pypi.org/project/torch/2.16.0/) | 2026-12-17 |
 | MCP Python SDK | [2.4.1](https://pypi.org/project/mcp/2.4.1/) | 2026-12-23 |
 

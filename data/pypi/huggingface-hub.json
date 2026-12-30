@@ -2,8 +2,14 @@
   "source": "pypi",
   "id": "huggingface-hub",
   "name": "Hugging Face Hub",
+  "repo": "huggingface/huggingface_hub",
   "topic": "AI & LLMs",
   "releases": [
+    {
+      "version": "2.9.0",
+      "date": "2026-12-30",
+      "url": "https://pypi.org/project/huggingface-hub/2.9.0/"
+    },
     {
       "version": "2.8.0",
       "date": "2026-12-17",
@@ -48,11 +54,6 @@
       "version": "2.0.0",
       "date": "2026-09-24",
       "url": "https://pypi.org/project/huggingface-hub/2.0.0/"
-    },
-    {
-      "version": "1.33.0",
-      "date": "2026-09-24",
-      "url": "https://pypi.org/project/huggingface-hub/1.33.0/"
     }
   ]
 }
