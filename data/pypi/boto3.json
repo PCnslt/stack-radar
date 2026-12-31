@@ -5,6 +5,11 @@
   "topic": "AWS & infrastructure",
   "releases": [
     {
+      "version": "1.45.11",
+      "date": "2026-12-30",
+      "url": "https://pypi.org/project/boto3/1.45.11/"
+    },
+    {
       "version": "1.45.10",
       "date": "2026-12-29",
       "url": "https://pypi.org/project/boto3/1.45.10/"
@@ -48,11 +53,6 @@
       "version": "1.45.2",
       "date": "2026-12-16",
       "url": "https://pypi.org/project/boto3/1.45.2/"
-    },
-    {
-      "version": "1.45.1",
-      "date": "2026-12-15",
-      "url": "https://pypi.org/project/boto3/1.45.1/"
     }
   ]
 }

@@ -10,6 +10,7 @@ A GitHub Actions job checks the official registries (Maven Central, PyPI, npm an
 | Date | Project | Version | Update |
 | --- | --- | --- | --- |
 | 2026-12-30 | AWS CDK | [2.280.1](https://www.npmjs.com/package/aws-cdk-lib/v/2.280.1) | patch |
+| 2026-12-30 | boto3 | [1.45.11](https://pypi.org/project/boto3/1.45.11/) | patch |
 | 2026-12-30 | Hugging Face Hub | [2.9.0](https://pypi.org/project/huggingface-hub/2.9.0/) | minor |
 | 2026-12-30 | LangChain4j | [1.26.0](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.26.0) | minor |
 | 2026-12-30 | MAVSDK Python | [4.8.0](https://pypi.org/project/mavsdk/4.8.0/) | minor |
@@ -80,7 +81,7 @@ A GitHub Actions job checks the official registries (Maven Central, PyPI, npm an
 
 | Project | Latest stable | Released |
 | --- | --- | --- |
-| boto3 | [1.45.10](https://pypi.org/project/boto3/1.45.10/) | 2026-12-29 |
+| boto3 | [1.45.11](https://pypi.org/project/boto3/1.45.11/) | 2026-12-30 |
 | AWS CDK | [2.280.1](https://www.npmjs.com/package/aws-cdk-lib/v/2.280.1) | 2026-12-30 |
 | AWS SDK for JavaScript (S3) | [3.1199.0](https://www.npmjs.com/package/@aws-sdk/client-s3/v/3.1199.0) | 2026-12-29 |
 | AWS SDK for Java 2.x | [2.61.9](https://central.sonatype.com/artifact/software.amazon.awssdk/bom/2.61.9) | 2026-12-29 |
