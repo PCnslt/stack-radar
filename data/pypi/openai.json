@@ -2,8 +2,14 @@
   "source": "pypi",
   "id": "openai",
   "name": "OpenAI Python SDK",
+  "repo": "openai/openai-python",
   "topic": "AI & LLMs",
   "releases": [
+    {
+      "version": "3.77.0",
+      "date": "2026-12-30",
+      "url": "https://pypi.org/project/openai/3.77.0/"
+    },
     {
       "version": "3.76.1",
       "date": "2026-12-23",
@@ -48,11 +54,6 @@
       "version": "3.70.0",
       "date": "2026-12-16",
       "url": "https://pypi.org/project/openai/3.70.0/"
-    },
-    {
-      "version": "3.69.1",
-      "date": "2026-12-14",
-      "url": "https://pypi.org/project/openai/3.69.1/"
     }
   ]
 }
