@@ -5,6 +5,11 @@
   "topic": "AWS & infrastructure",
   "releases": [
     {
+      "version": "3.1200.0",
+      "date": "2026-12-30",
+      "url": "https://www.npmjs.com/package/@aws-sdk/client-s3/v/3.1200.0"
+    },
+    {
       "version": "3.1199.0",
       "date": "2026-12-29",
       "url": "https://www.npmjs.com/package/@aws-sdk/client-s3/v/3.1199.0"
@@ -48,11 +53,6 @@
       "version": "3.1191.0",
       "date": "2026-12-15",
       "url": "https://www.npmjs.com/package/@aws-sdk/client-s3/v/3.1191.0"
-    },
-    {
-      "version": "3.1190.0",
-      "date": "2026-12-14",
-      "url": "https://www.npmjs.com/package/@aws-sdk/client-s3/v/3.1190.0"
     }
   ]
 }
